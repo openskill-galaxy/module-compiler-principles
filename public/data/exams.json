@@ -1,31 +1,61 @@
 [
   {
     "id": "mod-compiler-principles-exam-1",
-    "slug": "final-exam",
-    "title": "编译原理基础 核心期末综合自测",
-    "summary": "全面检验您对 编译原理基础 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "编译原理基础入门测验",
+    "summary": "覆盖编译流程、词法分析、Token 与自动机等基础概念，适合入门自测。",
     "difficulty": "easy",
     "questionIds": [
       "mod-compiler-principles-q-1",
       "mod-compiler-principles-q-2",
       "mod-compiler-principles-q-3",
-      "mod-compiler-principles-q-4",
-      "mod-compiler-principles-q-5",
-      "mod-compiler-principles-q-6"
+      "mod-compiler-principles-q-8",
+      "mod-compiler-principles-q-9",
+      "mod-compiler-principles-q-16",
+      "mod-compiler-principles-q-19",
+      "mod-compiler-principles-q-21"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-compiler-principles-exam-2",
-    "slug": "basic-exam",
-    "title": "编译原理基础 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "语法分析进阶强化测验",
+    "summary": "聚焦左递归、FIRST/FOLLOW 集、LL(1) 与 LR 冲突等语法分析核心考点。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-compiler-principles-q-1",
-      "mod-compiler-principles-q-2",
-      "mod-compiler-principles-q-3"
+      "mod-compiler-principles-q-4",
+      "mod-compiler-principles-q-5",
+      "mod-compiler-principles-q-6",
+      "mod-compiler-principles-q-7",
+      "mod-compiler-principles-q-10",
+      "mod-compiler-principles-q-11",
+      "mod-compiler-principles-q-12",
+      "mod-compiler-principles-q-17",
+      "mod-compiler-principles-q-22",
+      "mod-compiler-principles-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-compiler-principles-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "编译原理综合模拟卷",
+    "summary": "综合形式语言理论、LL/LR 分析能力、中间代码与优化的高阶模拟测试。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-compiler-principles-q-6",
+      "mod-compiler-principles-q-10",
+      "mod-compiler-principles-q-13",
+      "mod-compiler-principles-q-14",
+      "mod-compiler-principles-q-15",
+      "mod-compiler-principles-q-17",
+      "mod-compiler-principles-q-18",
+      "mod-compiler-principles-q-20",
+      "mod-compiler-principles-q-23",
+      "mod-compiler-principles-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60

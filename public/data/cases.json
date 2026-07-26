@@ -5,11 +5,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002438",
-      "cp-q-002429",
-      "cp-q-000878"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -29,11 +25,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003466",
-      "cp-q-000776",
-      "cp-q-001447"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -53,11 +45,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002961",
-      "cp-q-000365",
-      "cp-q-000781"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -77,11 +65,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003239",
-      "cp-q-001846",
-      "cp-q-002330"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -101,11 +85,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001072",
-      "cp-q-001518",
-      "cp-q-003261"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -125,11 +105,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002735",
-      "cp-q-002340",
-      "cp-q-001051"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -149,11 +125,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003678",
-      "cp-q-000436",
-      "cp-q-003559"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -173,11 +145,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003080",
-      "cp-q-001683",
-      "cp-q-000845"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -197,11 +165,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002284",
-      "cp-q-001542",
-      "cp-q-000083"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -221,11 +185,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001507",
-      "cp-q-001883",
-      "cp-q-003178"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -245,11 +205,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000998",
-      "cp-q-003453",
-      "cp-q-000854"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -269,11 +225,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002328",
-      "cp-q-000161",
-      "cp-q-002124"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -293,11 +245,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000509",
-      "cp-q-001145",
-      "cp-q-001825"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -317,11 +265,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002780",
-      "cp-q-003012",
-      "cp-q-003261"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -341,11 +285,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002626",
-      "cp-q-001540",
-      "cp-q-000727"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -365,11 +305,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002238",
-      "cp-q-000792",
-      "cp-q-001916"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -389,11 +325,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000527",
-      "cp-q-001868",
-      "cp-q-000717"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -413,11 +345,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002210",
-      "cp-q-003100",
-      "cp-q-001322"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -437,11 +365,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003368",
-      "cp-q-001252",
-      "cp-q-002945"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -461,11 +385,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001687",
-      "cp-q-001272",
-      "cp-q-002018"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -485,11 +405,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001300",
-      "cp-q-000713",
-      "cp-q-001961"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -509,11 +425,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000143",
-      "cp-q-001350",
-      "cp-q-002611"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -533,11 +445,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000727",
-      "cp-q-001952",
-      "cp-q-002999"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -557,11 +465,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002768",
-      "cp-q-001579",
-      "cp-q-001561"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -581,11 +485,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002391",
-      "cp-q-002706",
-      "cp-q-001033"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -605,11 +505,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003193",
-      "cp-q-001991",
-      "cp-q-000819"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -629,11 +525,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001688",
-      "cp-q-002839",
-      "cp-q-002919"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -653,11 +545,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001012",
-      "cp-q-001496",
-      "cp-q-002258"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -677,11 +565,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002735",
-      "cp-q-002612",
-      "cp-q-000442"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -701,11 +585,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002701",
-      "cp-q-001816",
-      "cp-q-001115"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -725,11 +605,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001593",
-      "cp-q-001471",
-      "cp-q-002802"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -749,11 +625,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003070",
-      "cp-q-003609",
-      "cp-q-002845"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -773,11 +645,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000947",
-      "cp-q-001337",
-      "cp-q-002437"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -797,11 +665,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002686",
-      "cp-q-003274",
-      "cp-q-002800"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -821,11 +685,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003650",
-      "cp-q-003522",
-      "cp-q-003592"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -845,11 +705,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002190",
-      "cp-q-001952",
-      "cp-q-000793"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -869,11 +725,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000320",
-      "cp-q-001562",
-      "cp-q-001685"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -893,11 +745,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003423",
-      "cp-q-001633",
-      "cp-q-000693"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -917,11 +765,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000120",
-      "cp-q-001013",
-      "cp-q-002974"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -941,11 +785,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000230",
-      "cp-q-002221",
-      "cp-q-000653"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -965,11 +805,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001996",
-      "cp-q-000422",
-      "cp-q-003499"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -989,11 +825,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001784",
-      "cp-q-000332",
-      "cp-q-001719"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003266",
-      "cp-q-001364",
-      "cp-q-001011"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000826",
-      "cp-q-002886",
-      "cp-q-000039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000378",
-      "cp-q-003279",
-      "cp-q-003507"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003532",
-      "cp-q-003651",
-      "cp-q-002662"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002204",
-      "cp-q-002313",
-      "cp-q-001046"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002124",
-      "cp-q-001855",
-      "cp-q-002087"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000736",
-      "cp-q-003644",
-      "cp-q-000191"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002858",
-      "cp-q-002218",
-      "cp-q-002467"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003430",
-      "cp-q-001035",
-      "cp-q-003214"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001102",
-      "cp-q-002302",
-      "cp-q-002450"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001877",
-      "cp-q-001545",
-      "cp-q-003338"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000704",
-      "cp-q-002353",
-      "cp-q-001267"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003272",
-      "cp-q-001581",
-      "cp-q-002005"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000875",
-      "cp-q-001298",
-      "cp-q-000709"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003011",
-      "cp-q-002393",
-      "cp-q-003210"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000796",
-      "cp-q-002178",
-      "cp-q-003468"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000145",
-      "cp-q-002357",
-      "cp-q-001206"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000078",
-      "cp-q-003306",
-      "cp-q-002209"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003048",
-      "cp-q-001969",
-      "cp-q-000741"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002739",
-      "cp-q-000408",
-      "cp-q-000911"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002546",
-      "cp-q-000918",
-      "cp-q-000225"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001896",
-      "cp-q-002468",
-      "cp-q-000790"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002987",
-      "cp-q-000533",
-      "cp-q-002296"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002506",
-      "cp-q-002980",
-      "cp-q-001093"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001716",
-      "cp-q-001879",
-      "cp-q-001912"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000188",
-      "cp-q-000044",
-      "cp-q-002666"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-000030",
-      "cp-q-000767",
-      "cp-q-000159"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001928",
-      "cp-q-002033",
-      "cp-q-003062"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002568",
-      "cp-q-000191",
-      "cp-q-000746"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003027",
-      "cp-q-002843",
-      "cp-q-000039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002730",
-      "cp-q-000054",
-      "cp-q-000009"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003127",
-      "cp-q-000650",
-      "cp-q-002868"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-003037",
-      "cp-q-000318",
-      "cp-q-000604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002802",
-      "cp-q-001488",
-      "cp-q-001370"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001826",
-      "cp-q-000306",
-      "cp-q-002196"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-001572",
-      "cp-q-003010",
-      "cp-q-003312"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002572",
-      "cp-q-002506",
-      "cp-q-001090"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cp-q-002198",
-      "cp-q-002187",
-      "cp-q-001827"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000658",
-      "cp-q-001884",
-      "cp-q-000717"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003188",
-      "cp-q-003162",
-      "cp-q-001507"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001198",
-      "cp-q-000224",
-      "cp-q-000988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000266",
-      "cp-q-000654",
-      "cp-q-003097"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001574",
-      "cp-q-001072",
-      "cp-q-002739"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000984",
-      "cp-q-001994",
-      "cp-q-002221"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000427",
-      "cp-q-003503",
-      "cp-q-002951"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001195",
-      "cp-q-002707",
-      "cp-q-001682"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001634",
-      "cp-q-000678",
-      "cp-q-000648"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001049",
-      "cp-q-003509",
-      "cp-q-000874"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003077",
-      "cp-q-001130",
-      "cp-q-002268"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002328",
-      "cp-q-002253",
-      "cp-q-002377"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003380",
-      "cp-q-003179",
-      "cp-q-002745"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001660",
-      "cp-q-001289",
-      "cp-q-002255"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002926",
-      "cp-q-002283",
-      "cp-q-000326"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002539",
-      "cp-q-001083",
-      "cp-q-002186"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003279",
-      "cp-q-000909",
-      "cp-q-001584"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001715",
-      "cp-q-002890",
-      "cp-q-001453"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001776",
-      "cp-q-001010",
-      "cp-q-003456"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002496",
-      "cp-q-000914",
-      "cp-q-002300"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003302",
-      "cp-q-000368",
-      "cp-q-003203"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000327",
-      "cp-q-003600",
-      "cp-q-002974"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002321",
-      "cp-q-000327",
-      "cp-q-002270"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002405",
-      "cp-q-002681",
-      "cp-q-003107"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003222",
-      "cp-q-000106",
-      "cp-q-003651"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003532",
-      "cp-q-003380",
-      "cp-q-001007"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001812",
-      "cp-q-002891",
-      "cp-q-002235"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001271",
-      "cp-q-000249",
-      "cp-q-001365"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001673",
-      "cp-q-000764",
-      "cp-q-001225"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000145",
-      "cp-q-000017",
-      "cp-q-001115"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000574",
-      "cp-q-000903",
-      "cp-q-001628"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002302",
-      "cp-q-000969",
-      "cp-q-000271"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000578",
-      "cp-q-002211",
-      "cp-q-003324"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001124",
-      "cp-q-002320",
-      "cp-q-002659"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000113",
-      "cp-q-000754",
-      "cp-q-002297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000379",
-      "cp-q-000349",
-      "cp-q-003361"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003634",
-      "cp-q-003624",
-      "cp-q-001860"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000829",
-      "cp-q-003468",
-      "cp-q-001721"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000116",
-      "cp-q-002053",
-      "cp-q-002418"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002032",
-      "cp-q-000254",
-      "cp-q-001726"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001485",
-      "cp-q-001969",
-      "cp-q-002489"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000221",
-      "cp-q-000064",
-      "cp-q-000939"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001500",
-      "cp-q-003031",
-      "cp-q-003026"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002309",
-      "cp-q-001238",
-      "cp-q-001970"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000565",
-      "cp-q-002795",
-      "cp-q-003480"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002362",
-      "cp-q-000558",
-      "cp-q-001929"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002967",
-      "cp-q-000820",
-      "cp-q-002797"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001638",
-      "cp-q-002278",
-      "cp-q-000770"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001845",
-      "cp-q-003056",
-      "cp-q-000400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000481",
-      "cp-q-001232",
-      "cp-q-002465"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002051",
-      "cp-q-002509",
-      "cp-q-003035"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000697",
-      "cp-q-002502",
-      "cp-q-002291"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001632",
-      "cp-q-003206",
-      "cp-q-000639"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001061",
-      "cp-q-000679",
-      "cp-q-000115"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000517",
-      "cp-q-001678",
-      "cp-q-001032"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002498",
-      "cp-q-000558",
-      "cp-q-003585"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002297",
-      "cp-q-001982",
-      "cp-q-000315"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003665",
-      "cp-q-003380",
-      "cp-q-002673"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002796",
-      "cp-q-001249",
-      "cp-q-003157"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002452",
-      "cp-q-003202",
-      "cp-q-001492"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002360",
-      "cp-q-002458",
-      "cp-q-002966"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001110",
-      "cp-q-001740",
-      "cp-q-003110"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003547",
-      "cp-q-000417",
-      "cp-q-001731"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002716",
-      "cp-q-002858",
-      "cp-q-000751"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001458",
-      "cp-q-001793",
-      "cp-q-002182"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003220",
-      "cp-q-003242",
-      "cp-q-002477"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001861",
-      "cp-q-003252",
-      "cp-q-001199"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002095",
-      "cp-q-001666",
-      "cp-q-001238"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000568",
-      "cp-q-002477",
-      "cp-q-002408"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003681",
-      "cp-q-002446",
-      "cp-q-001565"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001903",
-      "cp-q-002800",
-      "cp-q-000294"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002145",
-      "cp-q-001983",
-      "cp-q-002538"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001686",
-      "cp-q-001362",
-      "cp-q-002869"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002525",
-      "cp-q-001967",
-      "cp-q-002829"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001643",
-      "cp-q-001728",
-      "cp-q-000767"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-001730",
-      "cp-q-001999",
-      "cp-q-003677"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-003052",
-      "cp-q-000134",
-      "cp-q-002521"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000230",
-      "cp-q-003316",
-      "cp-q-002150"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-002700",
-      "cp-q-002679",
-      "cp-q-002981"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cp-q-000868",
-      "cp-q-001679",
-      "cp-q-003236"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001880",
-      "cp-q-001258",
-      "cp-q-000230"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002351",
-      "cp-q-003215",
-      "cp-q-002813"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001029",
-      "cp-q-001409",
-      "cp-q-000552"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000446",
-      "cp-q-001164",
-      "cp-q-002708"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002090",
-      "cp-q-001479",
-      "cp-q-002863"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001152",
-      "cp-q-000723",
-      "cp-q-000353"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002241",
-      "cp-q-000343",
-      "cp-q-002453"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000876",
-      "cp-q-002903",
-      "cp-q-000432"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000802",
-      "cp-q-003395",
-      "cp-q-003307"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001605",
-      "cp-q-003529",
-      "cp-q-002754"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002165",
-      "cp-q-001614",
-      "cp-q-002957"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001492",
-      "cp-q-000010",
-      "cp-q-002158"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002723",
-      "cp-q-002178",
-      "cp-q-003578"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000913",
-      "cp-q-002343",
-      "cp-q-000710"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000972",
-      "cp-q-001716",
-      "cp-q-000915"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000278",
-      "cp-q-000471",
-      "cp-q-000298"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002621",
-      "cp-q-001141",
-      "cp-q-001835"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001622",
-      "cp-q-003370",
-      "cp-q-002506"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000658",
-      "cp-q-002278",
-      "cp-q-002921"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000435",
-      "cp-q-000170",
-      "cp-q-002078"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001756",
-      "cp-q-002757",
-      "cp-q-001116"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003469",
-      "cp-q-002924",
-      "cp-q-003525"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002963",
-      "cp-q-003317",
-      "cp-q-000269"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003480",
-      "cp-q-001394",
-      "cp-q-002636"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000015",
-      "cp-q-000286",
-      "cp-q-002505"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001525",
-      "cp-q-002976",
-      "cp-q-002371"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000015",
-      "cp-q-003388",
-      "cp-q-003393"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002535",
-      "cp-q-000680",
-      "cp-q-002531"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000472",
-      "cp-q-000796",
-      "cp-q-002898"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001573",
-      "cp-q-003410",
-      "cp-q-002101"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003467",
-      "cp-q-001472",
-      "cp-q-001179"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001413",
-      "cp-q-000916",
-      "cp-q-000162"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002133",
-      "cp-q-002518",
-      "cp-q-001960"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002720",
-      "cp-q-001949",
-      "cp-q-003401"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000460",
-      "cp-q-001861",
-      "cp-q-001001"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003627",
-      "cp-q-001184",
-      "cp-q-000293"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001143",
-      "cp-q-002095",
-      "cp-q-003367"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003250",
-      "cp-q-002113",
-      "cp-q-001359"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003362",
-      "cp-q-003414",
-      "cp-q-001934"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000806",
-      "cp-q-002787",
-      "cp-q-001709"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000444",
-      "cp-q-002692",
-      "cp-q-002682"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000489",
-      "cp-q-002581",
-      "cp-q-000241"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002204",
-      "cp-q-003692",
-      "cp-q-000807"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000573",
-      "cp-q-000134",
-      "cp-q-002207"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001316",
-      "cp-q-001195",
-      "cp-q-003009"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001435",
-      "cp-q-003651",
-      "cp-q-002107"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002374",
-      "cp-q-002548",
-      "cp-q-000598"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001044",
-      "cp-q-003539",
-      "cp-q-000778"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002996",
-      "cp-q-000914",
-      "cp-q-002762"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003627",
-      "cp-q-000756",
-      "cp-q-001861"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002448",
-      "cp-q-000312",
-      "cp-q-003545"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002813",
-      "cp-q-002119",
-      "cp-q-001628"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002195",
-      "cp-q-002405",
-      "cp-q-000779"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001422",
-      "cp-q-003601",
-      "cp-q-002948"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001499",
-      "cp-q-000369",
-      "cp-q-001117"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003667",
-      "cp-q-000604",
-      "cp-q-000666"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000018",
-      "cp-q-000499",
-      "cp-q-002215"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002825",
-      "cp-q-001557",
-      "cp-q-002219"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001629",
-      "cp-q-001515",
-      "cp-q-002608"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002922",
-      "cp-q-003141",
-      "cp-q-001296"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002730",
-      "cp-q-000584",
-      "cp-q-000817"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002620",
-      "cp-q-000454",
-      "cp-q-000253"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000436",
-      "cp-q-003038",
-      "cp-q-001260"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000132",
-      "cp-q-003582",
-      "cp-q-001392"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000782",
-      "cp-q-001508",
-      "cp-q-003677"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002988",
-      "cp-q-003452",
-      "cp-q-001965"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001869",
-      "cp-q-002166",
-      "cp-q-001662"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002096",
-      "cp-q-002795",
-      "cp-q-000804"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000017",
-      "cp-q-002222",
-      "cp-q-003169"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000294",
-      "cp-q-002902",
-      "cp-q-000255"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002367",
-      "cp-q-002259",
-      "cp-q-003545"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003465",
-      "cp-q-003342",
-      "cp-q-002155"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001844",
-      "cp-q-001826",
-      "cp-q-001640"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000016",
-      "cp-q-003665",
-      "cp-q-003592"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002053",
-      "cp-q-000383",
-      "cp-q-003256"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002816",
-      "cp-q-002928",
-      "cp-q-002988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003207",
-      "cp-q-001338",
-      "cp-q-002364"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002445",
-      "cp-q-000353",
-      "cp-q-001664"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003572",
-      "cp-q-001152",
-      "cp-q-001427"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001830",
-      "cp-q-000463",
-      "cp-q-003188"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过Token识别掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002434",
-      "cp-q-002193",
-      "cp-q-002731"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Token识别"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过正规式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001561",
-      "cp-q-002477",
-      "cp-q-003469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "正规式"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过NFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000657",
-      "cp-q-001406",
-      "cp-q-002068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "NFA构造"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过DFA构造掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003331",
-      "cp-q-000308",
-      "cp-q-000712"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA构造"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过DFA最小化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001727",
-      "cp-q-002104",
-      "cp-q-001098"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DFA最小化"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过左递归消除掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000957",
-      "cp-q-001608",
-      "cp-q-002740"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左递归消除"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过左因子提取掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002562",
-      "cp-q-001705",
-      "cp-q-002532"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "左因子提取"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过FIRST/FOLLOW掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002989",
-      "cp-q-001380",
-      "cp-q-001722"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "FIRST/FOLLOW"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过LL1表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003169",
-      "cp-q-003128",
-      "cp-q-001483"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LL1表"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过预测分析掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002731",
-      "cp-q-001420",
-      "cp-q-002780"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "预测分析"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过LR项目掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002479",
-      "cp-q-003278",
-      "cp-q-003111"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "LR项目"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过语法树掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003625",
-      "cp-q-001072",
-      "cp-q-000852"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法树"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过属性计算掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000517",
-      "cp-q-000058",
-      "cp-q-002128"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "属性计算"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过符号表掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001495",
-      "cp-q-000376",
-      "cp-q-003192"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "符号表"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过三地址码掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-001717",
-      "cp-q-000346",
-      "cp-q-003499"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "三地址码"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过四元式掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000832",
-      "cp-q-000131",
-      "cp-q-002659"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四元式"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过基本块掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002257",
-      "cp-q-001200",
-      "cp-q-000511"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "基本块"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过优化掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-003230",
-      "cp-q-000366",
-      "cp-q-001428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "优化"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过词法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-002142",
-      "cp-q-001229",
-      "cp-q-002281"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "词法分析器设计"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过语法分析器设计掌握CP",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cp-q-000455",
-      "cp-q-001497",
-      "cp-q-001068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "语法分析器设计"
     ],
