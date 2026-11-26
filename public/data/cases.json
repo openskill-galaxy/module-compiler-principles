@@ -17,7 +17,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例1"
+    "slug": "token识别案例1",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-002",
@@ -37,7 +38,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例2"
+    "slug": "正规式案例2",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-003",
@@ -57,7 +59,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例3"
+    "slug": "nfa构造案例3",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-004",
@@ -77,7 +80,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例4"
+    "slug": "dfa构造案例4",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-005",
@@ -97,7 +101,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例5"
+    "slug": "dfa最小化案例5",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-006",
@@ -117,7 +122,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例6"
+    "slug": "左递归消除案例6",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-007",
@@ -137,7 +143,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例7"
+    "slug": "左因子提取案例7",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-008",
@@ -157,7 +164,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例8"
+    "slug": "first-follow案例8",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-009",
@@ -177,7 +185,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例9"
+    "slug": "ll1表案例9",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-010",
@@ -197,7 +206,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例10"
+    "slug": "预测分析案例10",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-011",
@@ -217,7 +227,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例11"
+    "slug": "lr项目案例11",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-012",
@@ -237,7 +248,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例12"
+    "slug": "语法树案例12",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-013",
@@ -257,7 +269,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例13"
+    "slug": "属性计算案例13",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-014",
@@ -277,7 +290,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例14"
+    "slug": "符号表案例14",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-015",
@@ -297,7 +311,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例15"
+    "slug": "三地址码案例15",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-016",
@@ -317,7 +332,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例16"
+    "slug": "四元式案例16",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-017",
@@ -337,7 +353,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例17"
+    "slug": "基本块案例17",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-018",
@@ -357,7 +374,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例18"
+    "slug": "优化案例18",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-019",
@@ -377,7 +395,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例19"
+    "slug": "词法分析器设计案例19",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-020",
@@ -397,7 +416,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例20"
+    "slug": "语法分析器设计案例20",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-021",
@@ -417,7 +437,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例21"
+    "slug": "token识别案例21",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-022",
@@ -437,7 +458,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例22"
+    "slug": "正规式案例22",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-023",
@@ -457,7 +479,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例23"
+    "slug": "nfa构造案例23",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-024",
@@ -477,7 +500,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例24"
+    "slug": "dfa构造案例24",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-025",
@@ -497,7 +521,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例25"
+    "slug": "dfa最小化案例25",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-026",
@@ -517,7 +542,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例26"
+    "slug": "左递归消除案例26",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-027",
@@ -537,7 +563,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例27"
+    "slug": "左因子提取案例27",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-028",
@@ -557,7 +584,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例28"
+    "slug": "first-follow案例28",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-029",
@@ -577,7 +605,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例29"
+    "slug": "ll1表案例29",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-030",
@@ -597,7 +626,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例30"
+    "slug": "预测分析案例30",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-031",
@@ -617,7 +647,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例31"
+    "slug": "lr项目案例31",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-032",
@@ -637,7 +668,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例32"
+    "slug": "语法树案例32",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-033",
@@ -657,7 +689,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例33"
+    "slug": "属性计算案例33",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-034",
@@ -677,7 +710,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例34"
+    "slug": "符号表案例34",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-035",
@@ -697,7 +731,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例35"
+    "slug": "三地址码案例35",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-036",
@@ -717,7 +752,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例36"
+    "slug": "四元式案例36",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-037",
@@ -737,7 +773,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例37"
+    "slug": "基本块案例37",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-038",
@@ -757,7 +794,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例38"
+    "slug": "优化案例38",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-039",
@@ -777,7 +815,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例39"
+    "slug": "词法分析器设计案例39",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-040",
@@ -797,7 +836,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例40"
+    "slug": "语法分析器设计案例40",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-041",
@@ -817,7 +857,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例41"
+    "slug": "token识别案例41",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-042",
@@ -837,7 +878,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例42"
+    "slug": "正规式案例42",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-043",
@@ -857,7 +899,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例43"
+    "slug": "nfa构造案例43",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-044",
@@ -877,7 +920,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例44"
+    "slug": "dfa构造案例44",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-045",
@@ -897,7 +941,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例45"
+    "slug": "dfa最小化案例45",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-046",
@@ -917,7 +962,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例46"
+    "slug": "左递归消除案例46",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-047",
@@ -937,7 +983,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例47"
+    "slug": "左因子提取案例47",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-048",
@@ -957,7 +1004,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例48"
+    "slug": "first-follow案例48",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-049",
@@ -977,7 +1025,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例49"
+    "slug": "ll1表案例49",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-050",
@@ -997,7 +1046,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例50"
+    "slug": "预测分析案例50",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-051",
@@ -1017,7 +1067,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例51"
+    "slug": "lr项目案例51",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-052",
@@ -1037,7 +1088,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例52"
+    "slug": "语法树案例52",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-053",
@@ -1057,7 +1109,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例53"
+    "slug": "属性计算案例53",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-054",
@@ -1077,7 +1130,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例54"
+    "slug": "符号表案例54",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-055",
@@ -1097,7 +1151,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例55"
+    "slug": "三地址码案例55",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-056",
@@ -1117,7 +1172,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例56"
+    "slug": "四元式案例56",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-057",
@@ -1137,7 +1193,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例57"
+    "slug": "基本块案例57",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-058",
@@ -1157,7 +1214,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例58"
+    "slug": "优化案例58",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-059",
@@ -1177,7 +1235,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例59"
+    "slug": "词法分析器设计案例59",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-060",
@@ -1197,7 +1256,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例60"
+    "slug": "语法分析器设计案例60",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-061",
@@ -1217,7 +1277,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例61"
+    "slug": "token识别案例61",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-062",
@@ -1237,7 +1298,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例62"
+    "slug": "正规式案例62",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-063",
@@ -1257,7 +1319,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例63"
+    "slug": "nfa构造案例63",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-064",
@@ -1277,7 +1340,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例64"
+    "slug": "dfa构造案例64",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-065",
@@ -1297,7 +1361,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例65"
+    "slug": "dfa最小化案例65",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-066",
@@ -1317,7 +1382,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例66"
+    "slug": "左递归消除案例66",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-067",
@@ -1337,7 +1403,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例67"
+    "slug": "左因子提取案例67",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-068",
@@ -1357,7 +1424,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例68"
+    "slug": "first-follow案例68",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-069",
@@ -1377,7 +1445,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例69"
+    "slug": "ll1表案例69",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-070",
@@ -1397,7 +1466,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例70"
+    "slug": "预测分析案例70",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-071",
@@ -1417,7 +1487,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例71"
+    "slug": "lr项目案例71",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-072",
@@ -1437,7 +1508,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例72"
+    "slug": "语法树案例72",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-073",
@@ -1457,7 +1529,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例73"
+    "slug": "属性计算案例73",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-074",
@@ -1477,7 +1550,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例74"
+    "slug": "符号表案例74",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-075",
@@ -1497,7 +1571,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例75"
+    "slug": "三地址码案例75",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-076",
@@ -1517,7 +1592,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例76"
+    "slug": "四元式案例76",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-077",
@@ -1537,7 +1613,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例77"
+    "slug": "基本块案例77",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-078",
@@ -1557,7 +1634,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例78"
+    "slug": "优化案例78",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-079",
@@ -1577,7 +1655,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例79"
+    "slug": "词法分析器设计案例79",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-080",
@@ -1597,7 +1676,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例80"
+    "slug": "语法分析器设计案例80",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-081",
@@ -1617,7 +1697,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例81"
+    "slug": "token识别案例81",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-082",
@@ -1637,7 +1718,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例82"
+    "slug": "正规式案例82",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-083",
@@ -1657,7 +1739,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例83"
+    "slug": "nfa构造案例83",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-084",
@@ -1677,7 +1760,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例84"
+    "slug": "dfa构造案例84",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-085",
@@ -1697,7 +1781,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例85"
+    "slug": "dfa最小化案例85",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-086",
@@ -1717,7 +1802,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例86"
+    "slug": "左递归消除案例86",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-087",
@@ -1737,7 +1823,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例87"
+    "slug": "左因子提取案例87",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-088",
@@ -1757,7 +1844,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例88"
+    "slug": "first-follow案例88",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-089",
@@ -1777,7 +1865,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例89"
+    "slug": "ll1表案例89",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-090",
@@ -1797,7 +1886,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例90"
+    "slug": "预测分析案例90",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-091",
@@ -1817,7 +1907,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例91"
+    "slug": "lr项目案例91",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-092",
@@ -1837,7 +1928,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例92"
+    "slug": "语法树案例92",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-093",
@@ -1857,7 +1949,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例93"
+    "slug": "属性计算案例93",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-094",
@@ -1877,7 +1970,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例94"
+    "slug": "符号表案例94",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-095",
@@ -1897,7 +1991,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例95"
+    "slug": "三地址码案例95",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-096",
@@ -1917,7 +2012,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例96"
+    "slug": "四元式案例96",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-097",
@@ -1937,7 +2033,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例97"
+    "slug": "基本块案例97",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-098",
@@ -1957,7 +2054,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例98"
+    "slug": "优化案例98",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-099",
@@ -1977,7 +2075,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例99"
+    "slug": "词法分析器设计案例99",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-100",
@@ -1997,7 +2096,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例100"
+    "slug": "语法分析器设计案例100",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-101",
@@ -2017,7 +2117,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例101"
+    "slug": "token识别案例101",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-102",
@@ -2037,7 +2138,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例102"
+    "slug": "正规式案例102",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-103",
@@ -2057,7 +2159,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例103"
+    "slug": "nfa构造案例103",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-104",
@@ -2077,7 +2180,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例104"
+    "slug": "dfa构造案例104",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-105",
@@ -2097,7 +2201,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例105"
+    "slug": "dfa最小化案例105",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-106",
@@ -2117,7 +2222,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例106"
+    "slug": "左递归消除案例106",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-107",
@@ -2137,7 +2243,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例107"
+    "slug": "左因子提取案例107",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-108",
@@ -2157,7 +2264,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例108"
+    "slug": "first-follow案例108",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-109",
@@ -2177,7 +2285,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例109"
+    "slug": "ll1表案例109",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-110",
@@ -2197,7 +2306,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例110"
+    "slug": "预测分析案例110",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-111",
@@ -2217,7 +2327,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例111"
+    "slug": "lr项目案例111",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-112",
@@ -2237,7 +2348,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例112"
+    "slug": "语法树案例112",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-113",
@@ -2257,7 +2369,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例113"
+    "slug": "属性计算案例113",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-114",
@@ -2277,7 +2390,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例114"
+    "slug": "符号表案例114",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-115",
@@ -2297,7 +2411,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例115"
+    "slug": "三地址码案例115",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-116",
@@ -2317,7 +2432,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例116"
+    "slug": "四元式案例116",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-117",
@@ -2337,7 +2453,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例117"
+    "slug": "基本块案例117",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-118",
@@ -2357,7 +2474,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例118"
+    "slug": "优化案例118",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-119",
@@ -2377,7 +2495,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例119"
+    "slug": "词法分析器设计案例119",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-120",
@@ -2397,7 +2516,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例120"
+    "slug": "语法分析器设计案例120",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-121",
@@ -2417,7 +2537,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例121"
+    "slug": "token识别案例121",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-122",
@@ -2437,7 +2558,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例122"
+    "slug": "正规式案例122",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-123",
@@ -2457,7 +2579,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例123"
+    "slug": "nfa构造案例123",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-124",
@@ -2477,7 +2600,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例124"
+    "slug": "dfa构造案例124",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-125",
@@ -2497,7 +2621,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例125"
+    "slug": "dfa最小化案例125",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-126",
@@ -2517,7 +2642,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例126"
+    "slug": "左递归消除案例126",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-127",
@@ -2537,7 +2663,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例127"
+    "slug": "左因子提取案例127",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-128",
@@ -2557,7 +2684,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例128"
+    "slug": "first-follow案例128",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-129",
@@ -2577,7 +2705,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例129"
+    "slug": "ll1表案例129",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-130",
@@ -2597,7 +2726,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例130"
+    "slug": "预测分析案例130",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-131",
@@ -2617,7 +2747,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例131"
+    "slug": "lr项目案例131",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-132",
@@ -2637,7 +2768,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例132"
+    "slug": "语法树案例132",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-133",
@@ -2657,7 +2789,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例133"
+    "slug": "属性计算案例133",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-134",
@@ -2677,7 +2810,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例134"
+    "slug": "符号表案例134",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-135",
@@ -2697,7 +2831,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例135"
+    "slug": "三地址码案例135",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-136",
@@ -2717,7 +2852,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例136"
+    "slug": "四元式案例136",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-137",
@@ -2737,7 +2873,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例137"
+    "slug": "基本块案例137",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-138",
@@ -2757,7 +2894,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例138"
+    "slug": "优化案例138",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-139",
@@ -2777,7 +2915,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例139"
+    "slug": "词法分析器设计案例139",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-140",
@@ -2797,7 +2936,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例140"
+    "slug": "语法分析器设计案例140",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-141",
@@ -2817,7 +2957,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例141"
+    "slug": "token识别案例141",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-142",
@@ -2837,7 +2978,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例142"
+    "slug": "正规式案例142",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-143",
@@ -2857,7 +2999,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例143"
+    "slug": "nfa构造案例143",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-144",
@@ -2877,7 +3020,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例144"
+    "slug": "dfa构造案例144",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-145",
@@ -2897,7 +3041,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例145"
+    "slug": "dfa最小化案例145",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-146",
@@ -2917,7 +3062,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例146"
+    "slug": "左递归消除案例146",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-147",
@@ -2937,7 +3083,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例147"
+    "slug": "左因子提取案例147",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-148",
@@ -2957,7 +3104,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例148"
+    "slug": "first-follow案例148",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-149",
@@ -2977,7 +3125,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例149"
+    "slug": "ll1表案例149",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-150",
@@ -2997,7 +3146,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例150"
+    "slug": "预测分析案例150",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-151",
@@ -3017,7 +3167,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例151"
+    "slug": "lr项目案例151",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-152",
@@ -3037,7 +3188,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例152"
+    "slug": "语法树案例152",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-153",
@@ -3057,7 +3209,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例153"
+    "slug": "属性计算案例153",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-154",
@@ -3077,7 +3230,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例154"
+    "slug": "符号表案例154",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-155",
@@ -3097,7 +3251,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例155"
+    "slug": "三地址码案例155",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-156",
@@ -3117,7 +3272,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例156"
+    "slug": "四元式案例156",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-157",
@@ -3137,7 +3293,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例157"
+    "slug": "基本块案例157",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-158",
@@ -3157,7 +3314,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例158"
+    "slug": "优化案例158",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-159",
@@ -3177,7 +3335,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例159"
+    "slug": "词法分析器设计案例159",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-160",
@@ -3197,7 +3356,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例160"
+    "slug": "语法分析器设计案例160",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-161",
@@ -3217,7 +3377,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例161"
+    "slug": "token识别案例161",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-162",
@@ -3237,7 +3398,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例162"
+    "slug": "正规式案例162",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-163",
@@ -3257,7 +3419,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例163"
+    "slug": "nfa构造案例163",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-164",
@@ -3277,7 +3440,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例164"
+    "slug": "dfa构造案例164",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-165",
@@ -3297,7 +3461,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例165"
+    "slug": "dfa最小化案例165",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-166",
@@ -3317,7 +3482,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例166"
+    "slug": "左递归消除案例166",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-167",
@@ -3337,7 +3503,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例167"
+    "slug": "左因子提取案例167",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-168",
@@ -3357,7 +3524,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例168"
+    "slug": "first-follow案例168",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-169",
@@ -3377,7 +3545,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例169"
+    "slug": "ll1表案例169",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-170",
@@ -3397,7 +3566,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例170"
+    "slug": "预测分析案例170",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-171",
@@ -3417,7 +3587,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例171"
+    "slug": "lr项目案例171",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-172",
@@ -3437,7 +3608,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例172"
+    "slug": "语法树案例172",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-173",
@@ -3457,7 +3629,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例173"
+    "slug": "属性计算案例173",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-174",
@@ -3477,7 +3650,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例174"
+    "slug": "符号表案例174",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-175",
@@ -3497,7 +3671,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例175"
+    "slug": "三地址码案例175",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-176",
@@ -3517,7 +3692,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例176"
+    "slug": "四元式案例176",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-177",
@@ -3537,7 +3713,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例177"
+    "slug": "基本块案例177",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-178",
@@ -3557,7 +3734,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例178"
+    "slug": "优化案例178",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-179",
@@ -3577,7 +3755,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例179"
+    "slug": "词法分析器设计案例179",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-180",
@@ -3597,7 +3776,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例180"
+    "slug": "语法分析器设计案例180",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-181",
@@ -3617,7 +3797,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例181"
+    "slug": "token识别案例181",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-182",
@@ -3637,7 +3818,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例182"
+    "slug": "正规式案例182",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-183",
@@ -3657,7 +3839,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例183"
+    "slug": "nfa构造案例183",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-184",
@@ -3677,7 +3860,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例184"
+    "slug": "dfa构造案例184",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-185",
@@ -3697,7 +3881,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例185"
+    "slug": "dfa最小化案例185",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-186",
@@ -3717,7 +3902,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例186"
+    "slug": "左递归消除案例186",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-187",
@@ -3737,7 +3923,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例187"
+    "slug": "左因子提取案例187",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-188",
@@ -3757,7 +3944,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例188"
+    "slug": "first-follow案例188",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-189",
@@ -3777,7 +3965,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例189"
+    "slug": "ll1表案例189",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-190",
@@ -3797,7 +3986,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例190"
+    "slug": "预测分析案例190",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-191",
@@ -3817,7 +4007,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例191"
+    "slug": "lr项目案例191",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-192",
@@ -3837,7 +4028,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例192"
+    "slug": "语法树案例192",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-193",
@@ -3857,7 +4049,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例193"
+    "slug": "属性计算案例193",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-194",
@@ -3877,7 +4070,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例194"
+    "slug": "符号表案例194",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-195",
@@ -3897,7 +4091,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例195"
+    "slug": "三地址码案例195",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-196",
@@ -3917,7 +4112,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例196"
+    "slug": "四元式案例196",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-197",
@@ -3937,7 +4133,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例197"
+    "slug": "基本块案例197",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-198",
@@ -3957,7 +4154,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例198"
+    "slug": "优化案例198",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-199",
@@ -3977,7 +4175,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例199"
+    "slug": "词法分析器设计案例199",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-200",
@@ -3997,7 +4196,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例200"
+    "slug": "语法分析器设计案例200",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-201",
@@ -4017,7 +4217,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例201"
+    "slug": "token识别案例201",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-202",
@@ -4037,7 +4238,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例202"
+    "slug": "正规式案例202",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-203",
@@ -4057,7 +4259,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例203"
+    "slug": "nfa构造案例203",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-204",
@@ -4077,7 +4280,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例204"
+    "slug": "dfa构造案例204",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-205",
@@ -4097,7 +4301,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例205"
+    "slug": "dfa最小化案例205",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-206",
@@ -4117,7 +4322,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例206"
+    "slug": "左递归消除案例206",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-207",
@@ -4137,7 +4343,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例207"
+    "slug": "左因子提取案例207",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-208",
@@ -4157,7 +4364,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例208"
+    "slug": "first-follow案例208",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-209",
@@ -4177,7 +4385,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例209"
+    "slug": "ll1表案例209",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-210",
@@ -4197,7 +4406,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例210"
+    "slug": "预测分析案例210",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-211",
@@ -4217,7 +4427,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例211"
+    "slug": "lr项目案例211",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-212",
@@ -4237,7 +4448,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例212"
+    "slug": "语法树案例212",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-213",
@@ -4257,7 +4469,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例213"
+    "slug": "属性计算案例213",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-214",
@@ -4277,7 +4490,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例214"
+    "slug": "符号表案例214",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-215",
@@ -4297,7 +4511,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例215"
+    "slug": "三地址码案例215",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-216",
@@ -4317,7 +4532,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例216"
+    "slug": "四元式案例216",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-217",
@@ -4337,7 +4553,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例217"
+    "slug": "基本块案例217",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-218",
@@ -4357,7 +4574,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例218"
+    "slug": "优化案例218",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-219",
@@ -4377,7 +4595,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例219"
+    "slug": "词法分析器设计案例219",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-220",
@@ -4397,7 +4616,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例220"
+    "slug": "语法分析器设计案例220",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-221",
@@ -4417,7 +4637,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例221"
+    "slug": "token识别案例221",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-222",
@@ -4437,7 +4658,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例222"
+    "slug": "正规式案例222",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-223",
@@ -4457,7 +4679,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例223"
+    "slug": "nfa构造案例223",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-224",
@@ -4477,7 +4700,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例224"
+    "slug": "dfa构造案例224",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-225",
@@ -4497,7 +4721,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例225"
+    "slug": "dfa最小化案例225",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-226",
@@ -4517,7 +4742,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例226"
+    "slug": "左递归消除案例226",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-227",
@@ -4537,7 +4763,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例227"
+    "slug": "左因子提取案例227",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-228",
@@ -4557,7 +4784,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例228"
+    "slug": "first-follow案例228",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-229",
@@ -4577,7 +4805,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例229"
+    "slug": "ll1表案例229",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-230",
@@ -4597,7 +4826,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例230"
+    "slug": "预测分析案例230",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-231",
@@ -4617,7 +4847,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例231"
+    "slug": "lr项目案例231",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-232",
@@ -4637,7 +4868,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例232"
+    "slug": "语法树案例232",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-233",
@@ -4657,7 +4889,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例233"
+    "slug": "属性计算案例233",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-234",
@@ -4677,7 +4910,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例234"
+    "slug": "符号表案例234",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-235",
@@ -4697,7 +4931,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例235"
+    "slug": "三地址码案例235",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-236",
@@ -4717,7 +4952,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例236"
+    "slug": "四元式案例236",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-237",
@@ -4737,7 +4973,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例237"
+    "slug": "基本块案例237",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-238",
@@ -4757,7 +4994,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例238"
+    "slug": "优化案例238",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-239",
@@ -4777,7 +5015,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例239"
+    "slug": "词法分析器设计案例239",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-240",
@@ -4797,7 +5036,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例240"
+    "slug": "语法分析器设计案例240",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-241",
@@ -4817,7 +5057,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Token识别掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "token识别案例241"
+    "slug": "token识别案例241",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-242",
@@ -4837,7 +5078,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过正规式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "正规式案例242"
+    "slug": "正规式案例242",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-243",
@@ -4857,7 +5099,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过NFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "nfa构造案例243"
+    "slug": "nfa构造案例243",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-244",
@@ -4877,7 +5120,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA构造掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa构造案例244"
+    "slug": "dfa构造案例244",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-245",
@@ -4897,7 +5141,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过DFA最小化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "dfa最小化案例245"
+    "slug": "dfa最小化案例245",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-246",
@@ -4917,7 +5162,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左递归消除掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左递归消除案例246"
+    "slug": "左递归消除案例246",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-247",
@@ -4937,7 +5183,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过左因子提取掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "左因子提取案例247"
+    "slug": "左因子提取案例247",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-248",
@@ -4957,7 +5204,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIRST/FOLLOW掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "first/follow案例248"
+    "slug": "first-follow案例248",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-249",
@@ -4977,7 +5225,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LL1表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "ll1表案例249"
+    "slug": "ll1表案例249",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-250",
@@ -4997,7 +5246,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过预测分析掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "预测分析案例250"
+    "slug": "预测分析案例250",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-251",
@@ -5017,7 +5267,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LR项目掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lr项目案例251"
+    "slug": "lr项目案例251",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-252",
@@ -5037,7 +5288,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法树掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法树案例252"
+    "slug": "语法树案例252",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-253",
@@ -5057,7 +5309,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过属性计算掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "属性计算案例253"
+    "slug": "属性计算案例253",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-254",
@@ -5077,7 +5330,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过符号表掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "符号表案例254"
+    "slug": "符号表案例254",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-255",
@@ -5097,7 +5351,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过三地址码掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "三地址码案例255"
+    "slug": "三地址码案例255",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-256",
@@ -5117,7 +5372,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过四元式掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "四元式案例256"
+    "slug": "四元式案例256",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-257",
@@ -5137,7 +5393,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过基本块掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "基本块案例257"
+    "slug": "基本块案例257",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-258",
@@ -5157,7 +5414,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过优化掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "优化案例258"
+    "slug": "优化案例258",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-259",
@@ -5177,7 +5435,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过词法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "词法分析器设计案例259"
+    "slug": "词法分析器设计案例259",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-case-260",
@@ -5197,6 +5456,20 @@
     "backgroundMarkdown": "# 案例背景\n\n通过语法分析器设计掌握CP",
     "tasksMarkdown": "# 实战任务\n\n1. **问题**: 分析\n2. **方法**: 构造\n3. **求解**: 计算\n4. **验证**: 检查",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "语法分析器设计案例260"
+    "slug": "语法分析器设计案例260",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "case-compiler-principles-workshop",
+    "slug": "workshop-compiler-principles",
+    "title": "用抽象语法树检验优先级",
+    "summary": "分别画树并后序求值，说明何时应保留括号表达的结构。",
+    "difficulty": "medium",
+    "tags": [],
+    "backgroundMarkdown": "小语言支持整数、加法、乘法与括号。输入有 2+3*4 和 (2+3)*4。",
+    "tasksMarkdown": "分别画树并后序求值，说明何时应保留括号表达的结构。",
+    "referenceMarkdown": "第一棵树以加为根，右子树为乘，得14。第二棵以乘为根，左子树为加，得20。若两次得到同值，应检查语法规则是否区分乘法与加法层级。",
+    "knowledgePoints": [],
+    "estimatedMinutes": 15
   }
 ]

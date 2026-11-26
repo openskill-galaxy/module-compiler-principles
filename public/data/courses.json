@@ -1,71 +1,69 @@
 [
   {
     "id": "mod-compiler-principles-c-1",
-    "title": "编译原理基础 架构原理与初始化",
+    "title": "编译阶段与词法单元 / 有限自动机与正则语言",
     "slug": "course-1",
-    "summary": "深度探索 编译原理基础 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖编译流程、词法分析、Token、正则表达式、有限自动机、自动机、子集构造。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-compiler-principles-l-1",
       "mod-compiler-principles-l-2"
     ],
     "tags": [
-      "编译原理",
+      "编译流程",
       "词法分析",
-      "语法分析",
+      "Token",
+      "正则表达式",
+      "有限自动机",
       "自动机",
-      "LL分析",
-      "LR分析",
-      "中间代码",
-      "符号表"
+      "子集构造"
     ]
   },
   {
     "id": "mod-compiler-principles-c-2",
-    "title": "编译原理基础 核心机制与开发实战",
+    "title": "预测分析与 FIRST、FOLLOW 集 / LR 冲突与文法二义性",
     "slug": "course-2",
-    "summary": "掌握 编译原理基础 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖LL分析、FIRST集、FOLLOW集、LR分析、冲突、二义性、悬空else。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.5,
     "lessons": [
       "mod-compiler-principles-l-3",
       "mod-compiler-principles-l-4"
     ],
     "tags": [
-      "编译原理",
-      "词法分析",
-      "语法分析",
-      "自动机",
       "LL分析",
+      "FIRST集",
+      "FOLLOW集",
       "LR分析",
-      "中间代码",
-      "符号表"
+      "冲突",
+      "二义性",
+      "悬空else"
     ]
   },
   {
     "id": "mod-compiler-principles-c-3",
-    "title": "编译原理基础 高级优化与生产部署",
+    "title": "类型检查与作用域 / 中间表示与优化等价性",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖语义分析、类型检查、符号表、作用域、中间代码、三地址码、代码优化、语义等价。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-compiler-principles-l-5",
       "mod-compiler-principles-l-6"
     ],
     "tags": [
-      "编译原理",
-      "词法分析",
-      "语法分析",
-      "自动机",
-      "LL分析",
-      "LR分析",
+      "语义分析",
+      "类型检查",
+      "符号表",
+      "作用域",
       "中间代码",
-      "符号表"
+      "三地址码",
+      "代码优化",
+      "语义等价"
     ]
   }
 ]

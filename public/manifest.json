@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "编译原理基础",
+  "name": "OpenSkill Galaxy — 编译原理基础",
+  "description": "面向计算机专业学生和语言工具学习者的编译器结构词法分析正规表达式有限自动机语法分析LL/LR语义分析符号表中间代码与课程设计训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-compiler-principles/",
+  "scope": "/module-compiler-principles/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

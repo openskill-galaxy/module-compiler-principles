@@ -8,13 +8,17 @@
       "CP"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-16"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "编译器",
     "summary": "语言翻译器",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-16"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编译器\n\n语言翻译器",
@@ -29,13 +33,19 @@
       "CP"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-2",
+      "mod-compiler-principles-q-21"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "词法分析",
     "summary": "单词识别",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-2",
+      "mod-compiler-principles-q-21"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 词法分析\n\n单词识别",
@@ -71,13 +81,17 @@
       "CP"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-9"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "语义分析",
     "summary": "含义确定",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-9"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 语义分析\n\n含义确定",
@@ -92,13 +106,17 @@
       "CP"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-3"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "有限自动机",
     "summary": "状态转换",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-3"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 有限自动机\n\n状态转换",
@@ -218,13 +236,17 @@
       "CP"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-11"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "符号表",
     "summary": "标识符管理",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-11"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 符号表\n\n标识符管理",
@@ -239,13 +261,19 @@
       "CP"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-8",
+      "mod-compiler-principles-q-17"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "中间代码",
     "summary": "中间表示",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-8",
+      "mod-compiler-principles-q-17"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 中间代码\n\n中间表示",
@@ -260,13 +288,17 @@
       "CP"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-8"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "三地址码",
     "summary": "3AC代码",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-8"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 三地址码\n\n3AC代码",
@@ -281,13 +313,19 @@
       "CP"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-compiler-principles-q-13",
+      "mod-compiler-principles-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "代码优化",
     "summary": "性能改进",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-compiler-principles-q-13",
+      "mod-compiler-principles-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 代码优化\n\n性能改进",
@@ -333,7 +371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念16\n\nCP概念",
-    "slug": "cp概念16"
+    "slug": "cp概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0017",
@@ -354,7 +393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念17\n\nCP概念",
-    "slug": "cp概念17"
+    "slug": "cp概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0018",
@@ -375,7 +415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念18\n\nCP概念",
-    "slug": "cp概念18"
+    "slug": "cp概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0019",
@@ -396,7 +437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念19\n\nCP概念",
-    "slug": "cp概念19"
+    "slug": "cp概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0020",
@@ -417,7 +459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念20\n\nCP概念",
-    "slug": "cp概念20"
+    "slug": "cp概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0021",
@@ -438,7 +481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念21\n\nCP概念",
-    "slug": "cp概念21"
+    "slug": "cp概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0022",
@@ -459,7 +503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念22\n\nCP概念",
-    "slug": "cp概念22"
+    "slug": "cp概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0023",
@@ -480,7 +525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念23\n\nCP概念",
-    "slug": "cp概念23"
+    "slug": "cp概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0024",
@@ -501,7 +547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念24\n\nCP概念",
-    "slug": "cp概念24"
+    "slug": "cp概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0025",
@@ -522,7 +569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念25\n\nCP概念",
-    "slug": "cp概念25"
+    "slug": "cp概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0026",
@@ -543,7 +591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念26\n\nCP概念",
-    "slug": "cp概念26"
+    "slug": "cp概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0027",
@@ -564,7 +613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念27\n\nCP概念",
-    "slug": "cp概念27"
+    "slug": "cp概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0028",
@@ -585,7 +635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念28\n\nCP概念",
-    "slug": "cp概念28"
+    "slug": "cp概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0029",
@@ -606,7 +657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念29\n\nCP概念",
-    "slug": "cp概念29"
+    "slug": "cp概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0030",
@@ -627,7 +679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念30\n\nCP概念",
-    "slug": "cp概念30"
+    "slug": "cp概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0031",
@@ -648,7 +701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念31\n\nCP概念",
-    "slug": "cp概念31"
+    "slug": "cp概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0032",
@@ -669,7 +723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念32\n\nCP概念",
-    "slug": "cp概念32"
+    "slug": "cp概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0033",
@@ -690,7 +745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念33\n\nCP概念",
-    "slug": "cp概念33"
+    "slug": "cp概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0034",
@@ -711,7 +767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念34\n\nCP概念",
-    "slug": "cp概念34"
+    "slug": "cp概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0035",
@@ -732,7 +789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念35\n\nCP概念",
-    "slug": "cp概念35"
+    "slug": "cp概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0036",
@@ -753,7 +811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念36\n\nCP概念",
-    "slug": "cp概念36"
+    "slug": "cp概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0037",
@@ -774,7 +833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念37\n\nCP概念",
-    "slug": "cp概念37"
+    "slug": "cp概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0038",
@@ -795,7 +855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念38\n\nCP概念",
-    "slug": "cp概念38"
+    "slug": "cp概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0039",
@@ -816,7 +877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念39\n\nCP概念",
-    "slug": "cp概念39"
+    "slug": "cp概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0040",
@@ -837,7 +899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念40\n\nCP概念",
-    "slug": "cp概念40"
+    "slug": "cp概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0041",
@@ -858,7 +921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念41\n\nCP概念",
-    "slug": "cp概念41"
+    "slug": "cp概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0042",
@@ -879,7 +943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念42\n\nCP概念",
-    "slug": "cp概念42"
+    "slug": "cp概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0043",
@@ -900,7 +965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念43\n\nCP概念",
-    "slug": "cp概念43"
+    "slug": "cp概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0044",
@@ -921,7 +987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念44\n\nCP概念",
-    "slug": "cp概念44"
+    "slug": "cp概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0045",
@@ -942,7 +1009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念45\n\nCP概念",
-    "slug": "cp概念45"
+    "slug": "cp概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0046",
@@ -963,7 +1031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念46\n\nCP概念",
-    "slug": "cp概念46"
+    "slug": "cp概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0047",
@@ -984,7 +1053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念47\n\nCP概念",
-    "slug": "cp概念47"
+    "slug": "cp概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0048",
@@ -1005,7 +1075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念48\n\nCP概念",
-    "slug": "cp概念48"
+    "slug": "cp概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0049",
@@ -1026,7 +1097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念49\n\nCP概念",
-    "slug": "cp概念49"
+    "slug": "cp概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0050",
@@ -1047,7 +1119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念50\n\nCP概念",
-    "slug": "cp概念50"
+    "slug": "cp概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0051",
@@ -1068,7 +1141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念51\n\nCP概念",
-    "slug": "cp概念51"
+    "slug": "cp概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0052",
@@ -1089,7 +1163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念52\n\nCP概念",
-    "slug": "cp概念52"
+    "slug": "cp概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0053",
@@ -1110,7 +1185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念53\n\nCP概念",
-    "slug": "cp概念53"
+    "slug": "cp概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0054",
@@ -1131,7 +1207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念54\n\nCP概念",
-    "slug": "cp概念54"
+    "slug": "cp概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0055",
@@ -1152,7 +1229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念55\n\nCP概念",
-    "slug": "cp概念55"
+    "slug": "cp概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0056",
@@ -1173,7 +1251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念56\n\nCP概念",
-    "slug": "cp概念56"
+    "slug": "cp概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0057",
@@ -1194,7 +1273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念57\n\nCP概念",
-    "slug": "cp概念57"
+    "slug": "cp概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0058",
@@ -1215,7 +1295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念58\n\nCP概念",
-    "slug": "cp概念58"
+    "slug": "cp概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0059",
@@ -1236,7 +1317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念59\n\nCP概念",
-    "slug": "cp概念59"
+    "slug": "cp概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0060",
@@ -1257,7 +1339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念60\n\nCP概念",
-    "slug": "cp概念60"
+    "slug": "cp概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0061",
@@ -1278,7 +1361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念61\n\nCP概念",
-    "slug": "cp概念61"
+    "slug": "cp概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0062",
@@ -1299,7 +1383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念62\n\nCP概念",
-    "slug": "cp概念62"
+    "slug": "cp概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0063",
@@ -1320,7 +1405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念63\n\nCP概念",
-    "slug": "cp概念63"
+    "slug": "cp概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0064",
@@ -1341,7 +1427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念64\n\nCP概念",
-    "slug": "cp概念64"
+    "slug": "cp概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0065",
@@ -1362,7 +1449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念65\n\nCP概念",
-    "slug": "cp概念65"
+    "slug": "cp概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0066",
@@ -1383,7 +1471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念66\n\nCP概念",
-    "slug": "cp概念66"
+    "slug": "cp概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0067",
@@ -1404,7 +1493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念67\n\nCP概念",
-    "slug": "cp概念67"
+    "slug": "cp概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0068",
@@ -1425,7 +1515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念68\n\nCP概念",
-    "slug": "cp概念68"
+    "slug": "cp概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0069",
@@ -1446,7 +1537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念69\n\nCP概念",
-    "slug": "cp概念69"
+    "slug": "cp概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0070",
@@ -1467,7 +1559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念70\n\nCP概念",
-    "slug": "cp概念70"
+    "slug": "cp概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0071",
@@ -1488,7 +1581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念71\n\nCP概念",
-    "slug": "cp概念71"
+    "slug": "cp概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0072",
@@ -1509,7 +1603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念72\n\nCP概念",
-    "slug": "cp概念72"
+    "slug": "cp概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0073",
@@ -1530,7 +1625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念73\n\nCP概念",
-    "slug": "cp概念73"
+    "slug": "cp概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0074",
@@ -1551,7 +1647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念74\n\nCP概念",
-    "slug": "cp概念74"
+    "slug": "cp概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0075",
@@ -1572,7 +1669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念75\n\nCP概念",
-    "slug": "cp概念75"
+    "slug": "cp概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0076",
@@ -1593,7 +1691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念76\n\nCP概念",
-    "slug": "cp概念76"
+    "slug": "cp概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0077",
@@ -1614,7 +1713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念77\n\nCP概念",
-    "slug": "cp概念77"
+    "slug": "cp概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0078",
@@ -1635,7 +1735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念78\n\nCP概念",
-    "slug": "cp概念78"
+    "slug": "cp概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0079",
@@ -1656,7 +1757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念79\n\nCP概念",
-    "slug": "cp概念79"
+    "slug": "cp概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0080",
@@ -1677,7 +1779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念80\n\nCP概念",
-    "slug": "cp概念80"
+    "slug": "cp概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0081",
@@ -1698,7 +1801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念81\n\nCP概念",
-    "slug": "cp概念81"
+    "slug": "cp概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0082",
@@ -1719,7 +1823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念82\n\nCP概念",
-    "slug": "cp概念82"
+    "slug": "cp概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0083",
@@ -1740,7 +1845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念83\n\nCP概念",
-    "slug": "cp概念83"
+    "slug": "cp概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0084",
@@ -1761,7 +1867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念84\n\nCP概念",
-    "slug": "cp概念84"
+    "slug": "cp概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0085",
@@ -1782,7 +1889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念85\n\nCP概念",
-    "slug": "cp概念85"
+    "slug": "cp概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0086",
@@ -1803,7 +1911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念86\n\nCP概念",
-    "slug": "cp概念86"
+    "slug": "cp概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0087",
@@ -1824,7 +1933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念87\n\nCP概念",
-    "slug": "cp概念87"
+    "slug": "cp概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0088",
@@ -1845,7 +1955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念88\n\nCP概念",
-    "slug": "cp概念88"
+    "slug": "cp概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0089",
@@ -1866,7 +1977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念89\n\nCP概念",
-    "slug": "cp概念89"
+    "slug": "cp概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0090",
@@ -1887,7 +1999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念90\n\nCP概念",
-    "slug": "cp概念90"
+    "slug": "cp概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0091",
@@ -1908,7 +2021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念91\n\nCP概念",
-    "slug": "cp概念91"
+    "slug": "cp概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0092",
@@ -1929,7 +2043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念92\n\nCP概念",
-    "slug": "cp概念92"
+    "slug": "cp概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0093",
@@ -1950,7 +2065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念93\n\nCP概念",
-    "slug": "cp概念93"
+    "slug": "cp概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0094",
@@ -1971,7 +2087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念94\n\nCP概念",
-    "slug": "cp概念94"
+    "slug": "cp概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0095",
@@ -1992,7 +2109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念95\n\nCP概念",
-    "slug": "cp概念95"
+    "slug": "cp概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0096",
@@ -2013,7 +2131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念96\n\nCP概念",
-    "slug": "cp概念96"
+    "slug": "cp概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0097",
@@ -2034,7 +2153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念97\n\nCP概念",
-    "slug": "cp概念97"
+    "slug": "cp概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0098",
@@ -2055,7 +2175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念98\n\nCP概念",
-    "slug": "cp概念98"
+    "slug": "cp概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0099",
@@ -2076,7 +2197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念99\n\nCP概念",
-    "slug": "cp概念99"
+    "slug": "cp概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0100",
@@ -2097,7 +2219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念100\n\nCP概念",
-    "slug": "cp概念100"
+    "slug": "cp概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0101",
@@ -2118,7 +2241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念101\n\nCP概念",
-    "slug": "cp概念101"
+    "slug": "cp概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0102",
@@ -2139,7 +2263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念102\n\nCP概念",
-    "slug": "cp概念102"
+    "slug": "cp概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0103",
@@ -2160,7 +2285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念103\n\nCP概念",
-    "slug": "cp概念103"
+    "slug": "cp概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0104",
@@ -2181,7 +2307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念104\n\nCP概念",
-    "slug": "cp概念104"
+    "slug": "cp概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0105",
@@ -2202,7 +2329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念105\n\nCP概念",
-    "slug": "cp概念105"
+    "slug": "cp概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0106",
@@ -2223,7 +2351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念106\n\nCP概念",
-    "slug": "cp概念106"
+    "slug": "cp概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0107",
@@ -2244,7 +2373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念107\n\nCP概念",
-    "slug": "cp概念107"
+    "slug": "cp概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0108",
@@ -2265,7 +2395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念108\n\nCP概念",
-    "slug": "cp概念108"
+    "slug": "cp概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0109",
@@ -2286,7 +2417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念109\n\nCP概念",
-    "slug": "cp概念109"
+    "slug": "cp概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0110",
@@ -2307,7 +2439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念110\n\nCP概念",
-    "slug": "cp概念110"
+    "slug": "cp概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0111",
@@ -2328,7 +2461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念111\n\nCP概念",
-    "slug": "cp概念111"
+    "slug": "cp概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0112",
@@ -2349,7 +2483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念112\n\nCP概念",
-    "slug": "cp概念112"
+    "slug": "cp概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0113",
@@ -2370,7 +2505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念113\n\nCP概念",
-    "slug": "cp概念113"
+    "slug": "cp概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0114",
@@ -2391,7 +2527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念114\n\nCP概念",
-    "slug": "cp概念114"
+    "slug": "cp概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0115",
@@ -2412,7 +2549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念115\n\nCP概念",
-    "slug": "cp概念115"
+    "slug": "cp概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0116",
@@ -2433,7 +2571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念116\n\nCP概念",
-    "slug": "cp概念116"
+    "slug": "cp概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0117",
@@ -2454,7 +2593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念117\n\nCP概念",
-    "slug": "cp概念117"
+    "slug": "cp概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0118",
@@ -2475,7 +2615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念118\n\nCP概念",
-    "slug": "cp概念118"
+    "slug": "cp概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0119",
@@ -2496,7 +2637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念119\n\nCP概念",
-    "slug": "cp概念119"
+    "slug": "cp概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0120",
@@ -2517,7 +2659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念120\n\nCP概念",
-    "slug": "cp概念120"
+    "slug": "cp概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0121",
@@ -2538,7 +2681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念121\n\nCP概念",
-    "slug": "cp概念121"
+    "slug": "cp概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0122",
@@ -2559,7 +2703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念122\n\nCP概念",
-    "slug": "cp概念122"
+    "slug": "cp概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0123",
@@ -2580,7 +2725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念123\n\nCP概念",
-    "slug": "cp概念123"
+    "slug": "cp概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0124",
@@ -2601,7 +2747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念124\n\nCP概念",
-    "slug": "cp概念124"
+    "slug": "cp概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0125",
@@ -2622,7 +2769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念125\n\nCP概念",
-    "slug": "cp概念125"
+    "slug": "cp概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0126",
@@ -2643,7 +2791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念126\n\nCP概念",
-    "slug": "cp概念126"
+    "slug": "cp概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0127",
@@ -2664,7 +2813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念127\n\nCP概念",
-    "slug": "cp概念127"
+    "slug": "cp概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0128",
@@ -2685,7 +2835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念128\n\nCP概念",
-    "slug": "cp概念128"
+    "slug": "cp概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0129",
@@ -2706,7 +2857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念129\n\nCP概念",
-    "slug": "cp概念129"
+    "slug": "cp概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0130",
@@ -2727,7 +2879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念130\n\nCP概念",
-    "slug": "cp概念130"
+    "slug": "cp概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0131",
@@ -2748,7 +2901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念131\n\nCP概念",
-    "slug": "cp概念131"
+    "slug": "cp概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0132",
@@ -2769,7 +2923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念132\n\nCP概念",
-    "slug": "cp概念132"
+    "slug": "cp概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0133",
@@ -2790,7 +2945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念133\n\nCP概念",
-    "slug": "cp概念133"
+    "slug": "cp概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0134",
@@ -2811,7 +2967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念134\n\nCP概念",
-    "slug": "cp概念134"
+    "slug": "cp概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0135",
@@ -2832,7 +2989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念135\n\nCP概念",
-    "slug": "cp概念135"
+    "slug": "cp概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0136",
@@ -2853,7 +3011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念136\n\nCP概念",
-    "slug": "cp概念136"
+    "slug": "cp概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0137",
@@ -2874,7 +3033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念137\n\nCP概念",
-    "slug": "cp概念137"
+    "slug": "cp概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0138",
@@ -2895,7 +3055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念138\n\nCP概念",
-    "slug": "cp概念138"
+    "slug": "cp概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0139",
@@ -2916,7 +3077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念139\n\nCP概念",
-    "slug": "cp概念139"
+    "slug": "cp概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0140",
@@ -2937,7 +3099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念140\n\nCP概念",
-    "slug": "cp概念140"
+    "slug": "cp概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0141",
@@ -2958,7 +3121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念141\n\nCP概念",
-    "slug": "cp概念141"
+    "slug": "cp概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0142",
@@ -2979,7 +3143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念142\n\nCP概念",
-    "slug": "cp概念142"
+    "slug": "cp概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0143",
@@ -3000,7 +3165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念143\n\nCP概念",
-    "slug": "cp概念143"
+    "slug": "cp概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0144",
@@ -3021,7 +3187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念144\n\nCP概念",
-    "slug": "cp概念144"
+    "slug": "cp概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0145",
@@ -3042,7 +3209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念145\n\nCP概念",
-    "slug": "cp概念145"
+    "slug": "cp概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0146",
@@ -3063,7 +3231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念146\n\nCP概念",
-    "slug": "cp概念146"
+    "slug": "cp概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0147",
@@ -3084,7 +3253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念147\n\nCP概念",
-    "slug": "cp概念147"
+    "slug": "cp概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0148",
@@ -3105,7 +3275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念148\n\nCP概念",
-    "slug": "cp概念148"
+    "slug": "cp概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0149",
@@ -3126,7 +3297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念149\n\nCP概念",
-    "slug": "cp概念149"
+    "slug": "cp概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0150",
@@ -3147,7 +3319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念150\n\nCP概念",
-    "slug": "cp概念150"
+    "slug": "cp概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0151",
@@ -3168,7 +3341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念151\n\nCP概念",
-    "slug": "cp概念151"
+    "slug": "cp概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0152",
@@ -3189,7 +3363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念152\n\nCP概念",
-    "slug": "cp概念152"
+    "slug": "cp概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0153",
@@ -3210,7 +3385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念153\n\nCP概念",
-    "slug": "cp概念153"
+    "slug": "cp概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0154",
@@ -3231,7 +3407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念154\n\nCP概念",
-    "slug": "cp概念154"
+    "slug": "cp概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0155",
@@ -3252,7 +3429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念155\n\nCP概念",
-    "slug": "cp概念155"
+    "slug": "cp概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0156",
@@ -3273,7 +3451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念156\n\nCP概念",
-    "slug": "cp概念156"
+    "slug": "cp概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0157",
@@ -3294,7 +3473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念157\n\nCP概念",
-    "slug": "cp概念157"
+    "slug": "cp概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0158",
@@ -3315,7 +3495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念158\n\nCP概念",
-    "slug": "cp概念158"
+    "slug": "cp概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0159",
@@ -3336,7 +3517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念159\n\nCP概念",
-    "slug": "cp概念159"
+    "slug": "cp概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0160",
@@ -3357,7 +3539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念160\n\nCP概念",
-    "slug": "cp概念160"
+    "slug": "cp概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0161",
@@ -3378,7 +3561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念161\n\nCP概念",
-    "slug": "cp概念161"
+    "slug": "cp概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0162",
@@ -3399,7 +3583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念162\n\nCP概念",
-    "slug": "cp概念162"
+    "slug": "cp概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0163",
@@ -3420,7 +3605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念163\n\nCP概念",
-    "slug": "cp概念163"
+    "slug": "cp概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0164",
@@ -3441,7 +3627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念164\n\nCP概念",
-    "slug": "cp概念164"
+    "slug": "cp概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0165",
@@ -3462,7 +3649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念165\n\nCP概念",
-    "slug": "cp概念165"
+    "slug": "cp概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0166",
@@ -3483,7 +3671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念166\n\nCP概念",
-    "slug": "cp概念166"
+    "slug": "cp概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0167",
@@ -3504,7 +3693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念167\n\nCP概念",
-    "slug": "cp概念167"
+    "slug": "cp概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0168",
@@ -3525,7 +3715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念168\n\nCP概念",
-    "slug": "cp概念168"
+    "slug": "cp概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0169",
@@ -3546,7 +3737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念169\n\nCP概念",
-    "slug": "cp概念169"
+    "slug": "cp概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0170",
@@ -3567,7 +3759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念170\n\nCP概念",
-    "slug": "cp概念170"
+    "slug": "cp概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0171",
@@ -3588,7 +3781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念171\n\nCP概念",
-    "slug": "cp概念171"
+    "slug": "cp概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0172",
@@ -3609,7 +3803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念172\n\nCP概念",
-    "slug": "cp概念172"
+    "slug": "cp概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0173",
@@ -3630,7 +3825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念173\n\nCP概念",
-    "slug": "cp概念173"
+    "slug": "cp概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0174",
@@ -3651,7 +3847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念174\n\nCP概念",
-    "slug": "cp概念174"
+    "slug": "cp概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0175",
@@ -3672,7 +3869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念175\n\nCP概念",
-    "slug": "cp概念175"
+    "slug": "cp概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0176",
@@ -3693,7 +3891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念176\n\nCP概念",
-    "slug": "cp概念176"
+    "slug": "cp概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0177",
@@ -3714,7 +3913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念177\n\nCP概念",
-    "slug": "cp概念177"
+    "slug": "cp概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0178",
@@ -3735,7 +3935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念178\n\nCP概念",
-    "slug": "cp概念178"
+    "slug": "cp概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0179",
@@ -3756,7 +3957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念179\n\nCP概念",
-    "slug": "cp概念179"
+    "slug": "cp概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0180",
@@ -3777,7 +3979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念180\n\nCP概念",
-    "slug": "cp概念180"
+    "slug": "cp概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0181",
@@ -3798,7 +4001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念181\n\nCP概念",
-    "slug": "cp概念181"
+    "slug": "cp概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0182",
@@ -3819,7 +4023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念182\n\nCP概念",
-    "slug": "cp概念182"
+    "slug": "cp概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0183",
@@ -3840,7 +4045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念183\n\nCP概念",
-    "slug": "cp概念183"
+    "slug": "cp概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0184",
@@ -3861,7 +4067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念184\n\nCP概念",
-    "slug": "cp概念184"
+    "slug": "cp概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0185",
@@ -3882,7 +4089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念185\n\nCP概念",
-    "slug": "cp概念185"
+    "slug": "cp概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0186",
@@ -3903,7 +4111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念186\n\nCP概念",
-    "slug": "cp概念186"
+    "slug": "cp概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0187",
@@ -3924,7 +4133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念187\n\nCP概念",
-    "slug": "cp概念187"
+    "slug": "cp概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0188",
@@ -3945,7 +4155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念188\n\nCP概念",
-    "slug": "cp概念188"
+    "slug": "cp概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0189",
@@ -3966,7 +4177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念189\n\nCP概念",
-    "slug": "cp概念189"
+    "slug": "cp概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0190",
@@ -3987,7 +4199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念190\n\nCP概念",
-    "slug": "cp概念190"
+    "slug": "cp概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0191",
@@ -4008,7 +4221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念191\n\nCP概念",
-    "slug": "cp概念191"
+    "slug": "cp概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0192",
@@ -4029,7 +4243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念192\n\nCP概念",
-    "slug": "cp概念192"
+    "slug": "cp概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0193",
@@ -4050,7 +4265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念193\n\nCP概念",
-    "slug": "cp概念193"
+    "slug": "cp概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0194",
@@ -4071,7 +4287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念194\n\nCP概念",
-    "slug": "cp概念194"
+    "slug": "cp概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0195",
@@ -4092,7 +4309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念195\n\nCP概念",
-    "slug": "cp概念195"
+    "slug": "cp概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0196",
@@ -4113,7 +4331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念196\n\nCP概念",
-    "slug": "cp概念196"
+    "slug": "cp概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0197",
@@ -4134,7 +4353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念197\n\nCP概念",
-    "slug": "cp概念197"
+    "slug": "cp概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0198",
@@ -4155,7 +4375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念198\n\nCP概念",
-    "slug": "cp概念198"
+    "slug": "cp概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0199",
@@ -4176,7 +4397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念199\n\nCP概念",
-    "slug": "cp概念199"
+    "slug": "cp概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0200",
@@ -4197,7 +4419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念200\n\nCP概念",
-    "slug": "cp概念200"
+    "slug": "cp概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0201",
@@ -4218,7 +4441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念201\n\nCP概念",
-    "slug": "cp概念201"
+    "slug": "cp概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0202",
@@ -4239,7 +4463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念202\n\nCP概念",
-    "slug": "cp概念202"
+    "slug": "cp概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0203",
@@ -4260,7 +4485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念203\n\nCP概念",
-    "slug": "cp概念203"
+    "slug": "cp概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0204",
@@ -4281,7 +4507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念204\n\nCP概念",
-    "slug": "cp概念204"
+    "slug": "cp概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0205",
@@ -4302,7 +4529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念205\n\nCP概念",
-    "slug": "cp概念205"
+    "slug": "cp概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0206",
@@ -4323,7 +4551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念206\n\nCP概念",
-    "slug": "cp概念206"
+    "slug": "cp概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0207",
@@ -4344,7 +4573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念207\n\nCP概念",
-    "slug": "cp概念207"
+    "slug": "cp概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0208",
@@ -4365,7 +4595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念208\n\nCP概念",
-    "slug": "cp概念208"
+    "slug": "cp概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0209",
@@ -4386,7 +4617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念209\n\nCP概念",
-    "slug": "cp概念209"
+    "slug": "cp概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0210",
@@ -4407,7 +4639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念210\n\nCP概念",
-    "slug": "cp概念210"
+    "slug": "cp概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0211",
@@ -4428,7 +4661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念211\n\nCP概念",
-    "slug": "cp概念211"
+    "slug": "cp概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0212",
@@ -4449,7 +4683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念212\n\nCP概念",
-    "slug": "cp概念212"
+    "slug": "cp概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0213",
@@ -4470,7 +4705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念213\n\nCP概念",
-    "slug": "cp概念213"
+    "slug": "cp概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0214",
@@ -4491,7 +4727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念214\n\nCP概念",
-    "slug": "cp概念214"
+    "slug": "cp概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0215",
@@ -4512,7 +4749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念215\n\nCP概念",
-    "slug": "cp概念215"
+    "slug": "cp概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0216",
@@ -4533,7 +4771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念216\n\nCP概念",
-    "slug": "cp概念216"
+    "slug": "cp概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0217",
@@ -4554,7 +4793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念217\n\nCP概念",
-    "slug": "cp概念217"
+    "slug": "cp概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0218",
@@ -4575,7 +4815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念218\n\nCP概念",
-    "slug": "cp概念218"
+    "slug": "cp概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0219",
@@ -4596,7 +4837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念219\n\nCP概念",
-    "slug": "cp概念219"
+    "slug": "cp概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0220",
@@ -4617,7 +4859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念220\n\nCP概念",
-    "slug": "cp概念220"
+    "slug": "cp概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0221",
@@ -4638,7 +4881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念221\n\nCP概念",
-    "slug": "cp概念221"
+    "slug": "cp概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0222",
@@ -4659,7 +4903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念222\n\nCP概念",
-    "slug": "cp概念222"
+    "slug": "cp概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0223",
@@ -4680,7 +4925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念223\n\nCP概念",
-    "slug": "cp概念223"
+    "slug": "cp概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0224",
@@ -4701,7 +4947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念224\n\nCP概念",
-    "slug": "cp概念224"
+    "slug": "cp概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0225",
@@ -4722,7 +4969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念225\n\nCP概念",
-    "slug": "cp概念225"
+    "slug": "cp概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0226",
@@ -4743,7 +4991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念226\n\nCP概念",
-    "slug": "cp概念226"
+    "slug": "cp概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0227",
@@ -4764,7 +5013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念227\n\nCP概念",
-    "slug": "cp概念227"
+    "slug": "cp概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0228",
@@ -4785,7 +5035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念228\n\nCP概念",
-    "slug": "cp概念228"
+    "slug": "cp概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0229",
@@ -4806,7 +5057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念229\n\nCP概念",
-    "slug": "cp概念229"
+    "slug": "cp概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0230",
@@ -4827,7 +5079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念230\n\nCP概念",
-    "slug": "cp概念230"
+    "slug": "cp概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0231",
@@ -4848,7 +5101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念231\n\nCP概念",
-    "slug": "cp概念231"
+    "slug": "cp概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0232",
@@ -4869,7 +5123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念232\n\nCP概念",
-    "slug": "cp概念232"
+    "slug": "cp概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0233",
@@ -4890,7 +5145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念233\n\nCP概念",
-    "slug": "cp概念233"
+    "slug": "cp概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0234",
@@ -4911,7 +5167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念234\n\nCP概念",
-    "slug": "cp概念234"
+    "slug": "cp概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0235",
@@ -4932,7 +5189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念235\n\nCP概念",
-    "slug": "cp概念235"
+    "slug": "cp概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0236",
@@ -4953,7 +5211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念236\n\nCP概念",
-    "slug": "cp概念236"
+    "slug": "cp概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0237",
@@ -4974,7 +5233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念237\n\nCP概念",
-    "slug": "cp概念237"
+    "slug": "cp概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0238",
@@ -4995,7 +5255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念238\n\nCP概念",
-    "slug": "cp概念238"
+    "slug": "cp概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0239",
@@ -5016,7 +5277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念239\n\nCP概念",
-    "slug": "cp概念239"
+    "slug": "cp概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0240",
@@ -5037,7 +5299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念240\n\nCP概念",
-    "slug": "cp概念240"
+    "slug": "cp概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0241",
@@ -5058,7 +5321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念241\n\nCP概念",
-    "slug": "cp概念241"
+    "slug": "cp概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0242",
@@ -5079,7 +5343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念242\n\nCP概念",
-    "slug": "cp概念242"
+    "slug": "cp概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0243",
@@ -5100,7 +5365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念243\n\nCP概念",
-    "slug": "cp概念243"
+    "slug": "cp概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0244",
@@ -5121,7 +5387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念244\n\nCP概念",
-    "slug": "cp概念244"
+    "slug": "cp概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0245",
@@ -5142,7 +5409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念245\n\nCP概念",
-    "slug": "cp概念245"
+    "slug": "cp概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0246",
@@ -5163,7 +5431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念246\n\nCP概念",
-    "slug": "cp概念246"
+    "slug": "cp概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0247",
@@ -5184,7 +5453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念247\n\nCP概念",
-    "slug": "cp概念247"
+    "slug": "cp概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0248",
@@ -5205,7 +5475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念248\n\nCP概念",
-    "slug": "cp概念248"
+    "slug": "cp概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0249",
@@ -5226,7 +5497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念249\n\nCP概念",
-    "slug": "cp概念249"
+    "slug": "cp概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0250",
@@ -5247,7 +5519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念250\n\nCP概念",
-    "slug": "cp概念250"
+    "slug": "cp概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0251",
@@ -5268,7 +5541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念251\n\nCP概念",
-    "slug": "cp概念251"
+    "slug": "cp概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0252",
@@ -5289,7 +5563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念252\n\nCP概念",
-    "slug": "cp概念252"
+    "slug": "cp概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0253",
@@ -5310,7 +5585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念253\n\nCP概念",
-    "slug": "cp概念253"
+    "slug": "cp概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0254",
@@ -5331,7 +5607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念254\n\nCP概念",
-    "slug": "cp概念254"
+    "slug": "cp概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0255",
@@ -5352,7 +5629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念255\n\nCP概念",
-    "slug": "cp概念255"
+    "slug": "cp概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0256",
@@ -5373,7 +5651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念256\n\nCP概念",
-    "slug": "cp概念256"
+    "slug": "cp概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0257",
@@ -5394,7 +5673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念257\n\nCP概念",
-    "slug": "cp概念257"
+    "slug": "cp概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0258",
@@ -5415,7 +5695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念258\n\nCP概念",
-    "slug": "cp概念258"
+    "slug": "cp概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0259",
@@ -5436,7 +5717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念259\n\nCP概念",
-    "slug": "cp概念259"
+    "slug": "cp概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0260",
@@ -5457,7 +5739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念260\n\nCP概念",
-    "slug": "cp概念260"
+    "slug": "cp概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0261",
@@ -5478,7 +5761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念261\n\nCP概念",
-    "slug": "cp概念261"
+    "slug": "cp概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0262",
@@ -5499,7 +5783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念262\n\nCP概念",
-    "slug": "cp概念262"
+    "slug": "cp概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0263",
@@ -5520,7 +5805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念263\n\nCP概念",
-    "slug": "cp概念263"
+    "slug": "cp概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0264",
@@ -5541,7 +5827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念264\n\nCP概念",
-    "slug": "cp概念264"
+    "slug": "cp概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0265",
@@ -5562,7 +5849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念265\n\nCP概念",
-    "slug": "cp概念265"
+    "slug": "cp概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0266",
@@ -5583,7 +5871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念266\n\nCP概念",
-    "slug": "cp概念266"
+    "slug": "cp概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0267",
@@ -5604,7 +5893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念267\n\nCP概念",
-    "slug": "cp概念267"
+    "slug": "cp概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0268",
@@ -5625,7 +5915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念268\n\nCP概念",
-    "slug": "cp概念268"
+    "slug": "cp概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0269",
@@ -5646,7 +5937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念269\n\nCP概念",
-    "slug": "cp概念269"
+    "slug": "cp概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0270",
@@ -5667,7 +5959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念270\n\nCP概念",
-    "slug": "cp概念270"
+    "slug": "cp概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0271",
@@ -5688,7 +5981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念271\n\nCP概念",
-    "slug": "cp概念271"
+    "slug": "cp概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0272",
@@ -5709,7 +6003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念272\n\nCP概念",
-    "slug": "cp概念272"
+    "slug": "cp概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0273",
@@ -5730,7 +6025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念273\n\nCP概念",
-    "slug": "cp概念273"
+    "slug": "cp概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0274",
@@ -5751,7 +6047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念274\n\nCP概念",
-    "slug": "cp概念274"
+    "slug": "cp概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0275",
@@ -5772,7 +6069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念275\n\nCP概念",
-    "slug": "cp概念275"
+    "slug": "cp概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0276",
@@ -5793,7 +6091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念276\n\nCP概念",
-    "slug": "cp概念276"
+    "slug": "cp概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0277",
@@ -5814,7 +6113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念277\n\nCP概念",
-    "slug": "cp概念277"
+    "slug": "cp概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0278",
@@ -5835,7 +6135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念278\n\nCP概念",
-    "slug": "cp概念278"
+    "slug": "cp概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0279",
@@ -5856,7 +6157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念279\n\nCP概念",
-    "slug": "cp概念279"
+    "slug": "cp概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0280",
@@ -5877,7 +6179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念280\n\nCP概念",
-    "slug": "cp概念280"
+    "slug": "cp概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0281",
@@ -5898,7 +6201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念281\n\nCP概念",
-    "slug": "cp概念281"
+    "slug": "cp概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0282",
@@ -5919,7 +6223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念282\n\nCP概念",
-    "slug": "cp概念282"
+    "slug": "cp概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0283",
@@ -5940,7 +6245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念283\n\nCP概念",
-    "slug": "cp概念283"
+    "slug": "cp概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0284",
@@ -5961,7 +6267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念284\n\nCP概念",
-    "slug": "cp概念284"
+    "slug": "cp概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0285",
@@ -5982,7 +6289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念285\n\nCP概念",
-    "slug": "cp概念285"
+    "slug": "cp概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0286",
@@ -6003,7 +6311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念286\n\nCP概念",
-    "slug": "cp概念286"
+    "slug": "cp概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0287",
@@ -6024,7 +6333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念287\n\nCP概念",
-    "slug": "cp概念287"
+    "slug": "cp概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0288",
@@ -6045,7 +6355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念288\n\nCP概念",
-    "slug": "cp概念288"
+    "slug": "cp概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0289",
@@ -6066,7 +6377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念289\n\nCP概念",
-    "slug": "cp概念289"
+    "slug": "cp概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0290",
@@ -6087,7 +6399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念290\n\nCP概念",
-    "slug": "cp概念290"
+    "slug": "cp概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0291",
@@ -6108,7 +6421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念291\n\nCP概念",
-    "slug": "cp概念291"
+    "slug": "cp概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0292",
@@ -6129,7 +6443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念292\n\nCP概念",
-    "slug": "cp概念292"
+    "slug": "cp概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0293",
@@ -6150,7 +6465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念293\n\nCP概念",
-    "slug": "cp概念293"
+    "slug": "cp概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0294",
@@ -6171,7 +6487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念294\n\nCP概念",
-    "slug": "cp概念294"
+    "slug": "cp概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0295",
@@ -6192,7 +6509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念295\n\nCP概念",
-    "slug": "cp概念295"
+    "slug": "cp概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0296",
@@ -6213,7 +6531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念296\n\nCP概念",
-    "slug": "cp概念296"
+    "slug": "cp概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0297",
@@ -6234,7 +6553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念297\n\nCP概念",
-    "slug": "cp概念297"
+    "slug": "cp概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0298",
@@ -6255,7 +6575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念298\n\nCP概念",
-    "slug": "cp概念298"
+    "slug": "cp概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0299",
@@ -6276,7 +6597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念299\n\nCP概念",
-    "slug": "cp概念299"
+    "slug": "cp概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0300",
@@ -6297,7 +6619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念300\n\nCP概念",
-    "slug": "cp概念300"
+    "slug": "cp概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0301",
@@ -6318,7 +6641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念301\n\nCP概念",
-    "slug": "cp概念301"
+    "slug": "cp概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0302",
@@ -6339,7 +6663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念302\n\nCP概念",
-    "slug": "cp概念302"
+    "slug": "cp概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0303",
@@ -6360,7 +6685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念303\n\nCP概念",
-    "slug": "cp概念303"
+    "slug": "cp概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0304",
@@ -6381,7 +6707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念304\n\nCP概念",
-    "slug": "cp概念304"
+    "slug": "cp概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0305",
@@ -6402,7 +6729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念305\n\nCP概念",
-    "slug": "cp概念305"
+    "slug": "cp概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0306",
@@ -6423,7 +6751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念306\n\nCP概念",
-    "slug": "cp概念306"
+    "slug": "cp概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0307",
@@ -6444,7 +6773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念307\n\nCP概念",
-    "slug": "cp概念307"
+    "slug": "cp概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0308",
@@ -6465,7 +6795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念308\n\nCP概念",
-    "slug": "cp概念308"
+    "slug": "cp概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0309",
@@ -6486,7 +6817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念309\n\nCP概念",
-    "slug": "cp概念309"
+    "slug": "cp概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0310",
@@ -6507,7 +6839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念310\n\nCP概念",
-    "slug": "cp概念310"
+    "slug": "cp概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0311",
@@ -6528,7 +6861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念311\n\nCP概念",
-    "slug": "cp概念311"
+    "slug": "cp概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0312",
@@ -6549,7 +6883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念312\n\nCP概念",
-    "slug": "cp概念312"
+    "slug": "cp概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0313",
@@ -6570,7 +6905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念313\n\nCP概念",
-    "slug": "cp概念313"
+    "slug": "cp概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0314",
@@ -6591,7 +6927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念314\n\nCP概念",
-    "slug": "cp概念314"
+    "slug": "cp概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0315",
@@ -6612,7 +6949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念315\n\nCP概念",
-    "slug": "cp概念315"
+    "slug": "cp概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0316",
@@ -6633,7 +6971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念316\n\nCP概念",
-    "slug": "cp概念316"
+    "slug": "cp概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0317",
@@ -6654,7 +6993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念317\n\nCP概念",
-    "slug": "cp概念317"
+    "slug": "cp概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0318",
@@ -6675,7 +7015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念318\n\nCP概念",
-    "slug": "cp概念318"
+    "slug": "cp概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0319",
@@ -6696,7 +7037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念319\n\nCP概念",
-    "slug": "cp概念319"
+    "slug": "cp概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0320",
@@ -6717,7 +7059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念320\n\nCP概念",
-    "slug": "cp概念320"
+    "slug": "cp概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0321",
@@ -6738,7 +7081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念321\n\nCP概念",
-    "slug": "cp概念321"
+    "slug": "cp概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0322",
@@ -6759,7 +7103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念322\n\nCP概念",
-    "slug": "cp概念322"
+    "slug": "cp概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0323",
@@ -6780,7 +7125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念323\n\nCP概念",
-    "slug": "cp概念323"
+    "slug": "cp概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0324",
@@ -6801,7 +7147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念324\n\nCP概念",
-    "slug": "cp概念324"
+    "slug": "cp概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0325",
@@ -6822,7 +7169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念325\n\nCP概念",
-    "slug": "cp概念325"
+    "slug": "cp概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0326",
@@ -6843,7 +7191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念326\n\nCP概念",
-    "slug": "cp概念326"
+    "slug": "cp概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0327",
@@ -6864,7 +7213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念327\n\nCP概念",
-    "slug": "cp概念327"
+    "slug": "cp概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0328",
@@ -6885,7 +7235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念328\n\nCP概念",
-    "slug": "cp概念328"
+    "slug": "cp概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0329",
@@ -6906,7 +7257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念329\n\nCP概念",
-    "slug": "cp概念329"
+    "slug": "cp概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0330",
@@ -6927,7 +7279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念330\n\nCP概念",
-    "slug": "cp概念330"
+    "slug": "cp概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0331",
@@ -6948,7 +7301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念331\n\nCP概念",
-    "slug": "cp概念331"
+    "slug": "cp概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0332",
@@ -6969,7 +7323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念332\n\nCP概念",
-    "slug": "cp概念332"
+    "slug": "cp概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0333",
@@ -6990,7 +7345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念333\n\nCP概念",
-    "slug": "cp概念333"
+    "slug": "cp概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0334",
@@ -7011,7 +7367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念334\n\nCP概念",
-    "slug": "cp概念334"
+    "slug": "cp概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0335",
@@ -7032,7 +7389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念335\n\nCP概念",
-    "slug": "cp概念335"
+    "slug": "cp概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0336",
@@ -7053,7 +7411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念336\n\nCP概念",
-    "slug": "cp概念336"
+    "slug": "cp概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0337",
@@ -7074,7 +7433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念337\n\nCP概念",
-    "slug": "cp概念337"
+    "slug": "cp概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0338",
@@ -7095,7 +7455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念338\n\nCP概念",
-    "slug": "cp概念338"
+    "slug": "cp概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0339",
@@ -7116,7 +7477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念339\n\nCP概念",
-    "slug": "cp概念339"
+    "slug": "cp概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0340",
@@ -7137,7 +7499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念340\n\nCP概念",
-    "slug": "cp概念340"
+    "slug": "cp概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0341",
@@ -7158,7 +7521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念341\n\nCP概念",
-    "slug": "cp概念341"
+    "slug": "cp概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0342",
@@ -7179,7 +7543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念342\n\nCP概念",
-    "slug": "cp概念342"
+    "slug": "cp概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0343",
@@ -7200,7 +7565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念343\n\nCP概念",
-    "slug": "cp概念343"
+    "slug": "cp概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0344",
@@ -7221,7 +7587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念344\n\nCP概念",
-    "slug": "cp概念344"
+    "slug": "cp概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0345",
@@ -7242,7 +7609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念345\n\nCP概念",
-    "slug": "cp概念345"
+    "slug": "cp概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0346",
@@ -7263,7 +7631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念346\n\nCP概念",
-    "slug": "cp概念346"
+    "slug": "cp概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0347",
@@ -7284,7 +7653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念347\n\nCP概念",
-    "slug": "cp概念347"
+    "slug": "cp概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0348",
@@ -7305,7 +7675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念348\n\nCP概念",
-    "slug": "cp概念348"
+    "slug": "cp概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0349",
@@ -7326,7 +7697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念349\n\nCP概念",
-    "slug": "cp概念349"
+    "slug": "cp概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0350",
@@ -7347,7 +7719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念350\n\nCP概念",
-    "slug": "cp概念350"
+    "slug": "cp概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0351",
@@ -7368,7 +7741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念351\n\nCP概念",
-    "slug": "cp概念351"
+    "slug": "cp概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0352",
@@ -7389,7 +7763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念352\n\nCP概念",
-    "slug": "cp概念352"
+    "slug": "cp概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0353",
@@ -7410,7 +7785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念353\n\nCP概念",
-    "slug": "cp概念353"
+    "slug": "cp概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0354",
@@ -7431,7 +7807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念354\n\nCP概念",
-    "slug": "cp概念354"
+    "slug": "cp概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0355",
@@ -7452,7 +7829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念355\n\nCP概念",
-    "slug": "cp概念355"
+    "slug": "cp概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0356",
@@ -7473,7 +7851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念356\n\nCP概念",
-    "slug": "cp概念356"
+    "slug": "cp概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0357",
@@ -7494,7 +7873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念357\n\nCP概念",
-    "slug": "cp概念357"
+    "slug": "cp概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0358",
@@ -7515,7 +7895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念358\n\nCP概念",
-    "slug": "cp概念358"
+    "slug": "cp概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0359",
@@ -7536,7 +7917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念359\n\nCP概念",
-    "slug": "cp概念359"
+    "slug": "cp概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0360",
@@ -7557,7 +7939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念360\n\nCP概念",
-    "slug": "cp概念360"
+    "slug": "cp概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0361",
@@ -7578,7 +7961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念361\n\nCP概念",
-    "slug": "cp概念361"
+    "slug": "cp概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0362",
@@ -7599,7 +7983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念362\n\nCP概念",
-    "slug": "cp概念362"
+    "slug": "cp概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0363",
@@ -7620,7 +8005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念363\n\nCP概念",
-    "slug": "cp概念363"
+    "slug": "cp概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0364",
@@ -7641,7 +8027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念364\n\nCP概念",
-    "slug": "cp概念364"
+    "slug": "cp概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0365",
@@ -7662,7 +8049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念365\n\nCP概念",
-    "slug": "cp概念365"
+    "slug": "cp概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0366",
@@ -7683,7 +8071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念366\n\nCP概念",
-    "slug": "cp概念366"
+    "slug": "cp概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0367",
@@ -7704,7 +8093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念367\n\nCP概念",
-    "slug": "cp概念367"
+    "slug": "cp概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0368",
@@ -7725,7 +8115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念368\n\nCP概念",
-    "slug": "cp概念368"
+    "slug": "cp概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0369",
@@ -7746,7 +8137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念369\n\nCP概念",
-    "slug": "cp概念369"
+    "slug": "cp概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0370",
@@ -7767,7 +8159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念370\n\nCP概念",
-    "slug": "cp概念370"
+    "slug": "cp概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0371",
@@ -7788,7 +8181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念371\n\nCP概念",
-    "slug": "cp概念371"
+    "slug": "cp概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0372",
@@ -7809,7 +8203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念372\n\nCP概念",
-    "slug": "cp概念372"
+    "slug": "cp概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0373",
@@ -7830,7 +8225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念373\n\nCP概念",
-    "slug": "cp概念373"
+    "slug": "cp概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0374",
@@ -7851,7 +8247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念374\n\nCP概念",
-    "slug": "cp概念374"
+    "slug": "cp概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0375",
@@ -7872,7 +8269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念375\n\nCP概念",
-    "slug": "cp概念375"
+    "slug": "cp概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0376",
@@ -7893,7 +8291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念376\n\nCP概念",
-    "slug": "cp概念376"
+    "slug": "cp概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0377",
@@ -7914,7 +8313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念377\n\nCP概念",
-    "slug": "cp概念377"
+    "slug": "cp概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0378",
@@ -7935,7 +8335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念378\n\nCP概念",
-    "slug": "cp概念378"
+    "slug": "cp概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0379",
@@ -7956,7 +8357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念379\n\nCP概念",
-    "slug": "cp概念379"
+    "slug": "cp概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0380",
@@ -7977,7 +8379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念380\n\nCP概念",
-    "slug": "cp概念380"
+    "slug": "cp概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0381",
@@ -7998,7 +8401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念381\n\nCP概念",
-    "slug": "cp概念381"
+    "slug": "cp概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0382",
@@ -8019,7 +8423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念382\n\nCP概念",
-    "slug": "cp概念382"
+    "slug": "cp概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0383",
@@ -8040,7 +8445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念383\n\nCP概念",
-    "slug": "cp概念383"
+    "slug": "cp概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0384",
@@ -8061,7 +8467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念384\n\nCP概念",
-    "slug": "cp概念384"
+    "slug": "cp概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0385",
@@ -8082,7 +8489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念385\n\nCP概念",
-    "slug": "cp概念385"
+    "slug": "cp概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0386",
@@ -8103,7 +8511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念386\n\nCP概念",
-    "slug": "cp概念386"
+    "slug": "cp概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0387",
@@ -8124,7 +8533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念387\n\nCP概念",
-    "slug": "cp概念387"
+    "slug": "cp概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0388",
@@ -8145,7 +8555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念388\n\nCP概念",
-    "slug": "cp概念388"
+    "slug": "cp概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0389",
@@ -8166,7 +8577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念389\n\nCP概念",
-    "slug": "cp概念389"
+    "slug": "cp概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0390",
@@ -8187,7 +8599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念390\n\nCP概念",
-    "slug": "cp概念390"
+    "slug": "cp概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0391",
@@ -8208,7 +8621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念391\n\nCP概念",
-    "slug": "cp概念391"
+    "slug": "cp概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0392",
@@ -8229,7 +8643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念392\n\nCP概念",
-    "slug": "cp概念392"
+    "slug": "cp概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0393",
@@ -8250,7 +8665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念393\n\nCP概念",
-    "slug": "cp概念393"
+    "slug": "cp概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0394",
@@ -8271,7 +8687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念394\n\nCP概念",
-    "slug": "cp概念394"
+    "slug": "cp概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0395",
@@ -8292,7 +8709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念395\n\nCP概念",
-    "slug": "cp概念395"
+    "slug": "cp概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0396",
@@ -8313,7 +8731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念396\n\nCP概念",
-    "slug": "cp概念396"
+    "slug": "cp概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0397",
@@ -8334,7 +8753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念397\n\nCP概念",
-    "slug": "cp概念397"
+    "slug": "cp概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0398",
@@ -8355,7 +8775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念398\n\nCP概念",
-    "slug": "cp概念398"
+    "slug": "cp概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0399",
@@ -8376,7 +8797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念399\n\nCP概念",
-    "slug": "cp概念399"
+    "slug": "cp概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0400",
@@ -8397,7 +8819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念400\n\nCP概念",
-    "slug": "cp概念400"
+    "slug": "cp概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0401",
@@ -8418,7 +8841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念401\n\nCP概念",
-    "slug": "cp概念401"
+    "slug": "cp概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0402",
@@ -8439,7 +8863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念402\n\nCP概念",
-    "slug": "cp概念402"
+    "slug": "cp概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0403",
@@ -8460,7 +8885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念403\n\nCP概念",
-    "slug": "cp概念403"
+    "slug": "cp概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0404",
@@ -8481,7 +8907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念404\n\nCP概念",
-    "slug": "cp概念404"
+    "slug": "cp概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0405",
@@ -8502,7 +8929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念405\n\nCP概念",
-    "slug": "cp概念405"
+    "slug": "cp概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0406",
@@ -8523,7 +8951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念406\n\nCP概念",
-    "slug": "cp概念406"
+    "slug": "cp概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0407",
@@ -8544,7 +8973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念407\n\nCP概念",
-    "slug": "cp概念407"
+    "slug": "cp概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0408",
@@ -8565,7 +8995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念408\n\nCP概念",
-    "slug": "cp概念408"
+    "slug": "cp概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0409",
@@ -8586,7 +9017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念409\n\nCP概念",
-    "slug": "cp概念409"
+    "slug": "cp概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0410",
@@ -8607,7 +9039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念410\n\nCP概念",
-    "slug": "cp概念410"
+    "slug": "cp概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0411",
@@ -8628,7 +9061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念411\n\nCP概念",
-    "slug": "cp概念411"
+    "slug": "cp概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0412",
@@ -8649,7 +9083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念412\n\nCP概念",
-    "slug": "cp概念412"
+    "slug": "cp概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0413",
@@ -8670,7 +9105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念413\n\nCP概念",
-    "slug": "cp概念413"
+    "slug": "cp概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0414",
@@ -8691,7 +9127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念414\n\nCP概念",
-    "slug": "cp概念414"
+    "slug": "cp概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0415",
@@ -8712,7 +9149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念415\n\nCP概念",
-    "slug": "cp概念415"
+    "slug": "cp概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0416",
@@ -8733,7 +9171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念416\n\nCP概念",
-    "slug": "cp概念416"
+    "slug": "cp概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0417",
@@ -8754,7 +9193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念417\n\nCP概念",
-    "slug": "cp概念417"
+    "slug": "cp概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0418",
@@ -8775,7 +9215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念418\n\nCP概念",
-    "slug": "cp概念418"
+    "slug": "cp概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0419",
@@ -8796,7 +9237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念419\n\nCP概念",
-    "slug": "cp概念419"
+    "slug": "cp概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0420",
@@ -8817,7 +9259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念420\n\nCP概念",
-    "slug": "cp概念420"
+    "slug": "cp概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0421",
@@ -8838,7 +9281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念421\n\nCP概念",
-    "slug": "cp概念421"
+    "slug": "cp概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0422",
@@ -8859,7 +9303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念422\n\nCP概念",
-    "slug": "cp概念422"
+    "slug": "cp概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0423",
@@ -8880,7 +9325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念423\n\nCP概念",
-    "slug": "cp概念423"
+    "slug": "cp概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0424",
@@ -8901,7 +9347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念424\n\nCP概念",
-    "slug": "cp概念424"
+    "slug": "cp概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0425",
@@ -8922,7 +9369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念425\n\nCP概念",
-    "slug": "cp概念425"
+    "slug": "cp概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0426",
@@ -8943,7 +9391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念426\n\nCP概念",
-    "slug": "cp概念426"
+    "slug": "cp概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0427",
@@ -8964,7 +9413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念427\n\nCP概念",
-    "slug": "cp概念427"
+    "slug": "cp概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0428",
@@ -8985,7 +9435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念428\n\nCP概念",
-    "slug": "cp概念428"
+    "slug": "cp概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0429",
@@ -9006,7 +9457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念429\n\nCP概念",
-    "slug": "cp概念429"
+    "slug": "cp概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0430",
@@ -9027,7 +9479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念430\n\nCP概念",
-    "slug": "cp概念430"
+    "slug": "cp概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0431",
@@ -9048,7 +9501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念431\n\nCP概念",
-    "slug": "cp概念431"
+    "slug": "cp概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0432",
@@ -9069,7 +9523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念432\n\nCP概念",
-    "slug": "cp概念432"
+    "slug": "cp概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0433",
@@ -9090,7 +9545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念433\n\nCP概念",
-    "slug": "cp概念433"
+    "slug": "cp概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0434",
@@ -9111,7 +9567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念434\n\nCP概念",
-    "slug": "cp概念434"
+    "slug": "cp概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0435",
@@ -9132,7 +9589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念435\n\nCP概念",
-    "slug": "cp概念435"
+    "slug": "cp概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0436",
@@ -9153,7 +9611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念436\n\nCP概念",
-    "slug": "cp概念436"
+    "slug": "cp概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0437",
@@ -9174,7 +9633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念437\n\nCP概念",
-    "slug": "cp概念437"
+    "slug": "cp概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0438",
@@ -9195,7 +9655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念438\n\nCP概念",
-    "slug": "cp概念438"
+    "slug": "cp概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0439",
@@ -9216,7 +9677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念439\n\nCP概念",
-    "slug": "cp概念439"
+    "slug": "cp概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0440",
@@ -9237,7 +9699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念440\n\nCP概念",
-    "slug": "cp概念440"
+    "slug": "cp概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0441",
@@ -9258,7 +9721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念441\n\nCP概念",
-    "slug": "cp概念441"
+    "slug": "cp概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0442",
@@ -9279,7 +9743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念442\n\nCP概念",
-    "slug": "cp概念442"
+    "slug": "cp概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0443",
@@ -9300,7 +9765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念443\n\nCP概念",
-    "slug": "cp概念443"
+    "slug": "cp概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0444",
@@ -9321,7 +9787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念444\n\nCP概念",
-    "slug": "cp概念444"
+    "slug": "cp概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0445",
@@ -9342,7 +9809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念445\n\nCP概念",
-    "slug": "cp概念445"
+    "slug": "cp概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0446",
@@ -9363,7 +9831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念446\n\nCP概念",
-    "slug": "cp概念446"
+    "slug": "cp概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0447",
@@ -9384,7 +9853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念447\n\nCP概念",
-    "slug": "cp概念447"
+    "slug": "cp概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0448",
@@ -9405,7 +9875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念448\n\nCP概念",
-    "slug": "cp概念448"
+    "slug": "cp概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0449",
@@ -9426,7 +9897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念449\n\nCP概念",
-    "slug": "cp概念449"
+    "slug": "cp概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0450",
@@ -9447,7 +9919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念450\n\nCP概念",
-    "slug": "cp概念450"
+    "slug": "cp概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0451",
@@ -9468,7 +9941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念451\n\nCP概念",
-    "slug": "cp概念451"
+    "slug": "cp概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0452",
@@ -9489,7 +9963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念452\n\nCP概念",
-    "slug": "cp概念452"
+    "slug": "cp概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0453",
@@ -9510,7 +9985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念453\n\nCP概念",
-    "slug": "cp概念453"
+    "slug": "cp概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0454",
@@ -9531,7 +10007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念454\n\nCP概念",
-    "slug": "cp概念454"
+    "slug": "cp概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0455",
@@ -9552,7 +10029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念455\n\nCP概念",
-    "slug": "cp概念455"
+    "slug": "cp概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0456",
@@ -9573,7 +10051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念456\n\nCP概念",
-    "slug": "cp概念456"
+    "slug": "cp概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0457",
@@ -9594,7 +10073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念457\n\nCP概念",
-    "slug": "cp概念457"
+    "slug": "cp概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0458",
@@ -9615,7 +10095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念458\n\nCP概念",
-    "slug": "cp概念458"
+    "slug": "cp概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0459",
@@ -9636,7 +10117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念459\n\nCP概念",
-    "slug": "cp概念459"
+    "slug": "cp概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0460",
@@ -9657,7 +10139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念460\n\nCP概念",
-    "slug": "cp概念460"
+    "slug": "cp概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0461",
@@ -9678,7 +10161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念461\n\nCP概念",
-    "slug": "cp概念461"
+    "slug": "cp概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0462",
@@ -9699,7 +10183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念462\n\nCP概念",
-    "slug": "cp概念462"
+    "slug": "cp概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0463",
@@ -9720,7 +10205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念463\n\nCP概念",
-    "slug": "cp概念463"
+    "slug": "cp概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0464",
@@ -9741,7 +10227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念464\n\nCP概念",
-    "slug": "cp概念464"
+    "slug": "cp概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0465",
@@ -9762,7 +10249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念465\n\nCP概念",
-    "slug": "cp概念465"
+    "slug": "cp概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0466",
@@ -9783,7 +10271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念466\n\nCP概念",
-    "slug": "cp概念466"
+    "slug": "cp概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0467",
@@ -9804,7 +10293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念467\n\nCP概念",
-    "slug": "cp概念467"
+    "slug": "cp概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0468",
@@ -9825,7 +10315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念468\n\nCP概念",
-    "slug": "cp概念468"
+    "slug": "cp概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0469",
@@ -9846,7 +10337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念469\n\nCP概念",
-    "slug": "cp概念469"
+    "slug": "cp概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0470",
@@ -9867,7 +10359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念470\n\nCP概念",
-    "slug": "cp概念470"
+    "slug": "cp概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0471",
@@ -9888,7 +10381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念471\n\nCP概念",
-    "slug": "cp概念471"
+    "slug": "cp概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0472",
@@ -9909,7 +10403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念472\n\nCP概念",
-    "slug": "cp概念472"
+    "slug": "cp概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0473",
@@ -9930,7 +10425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念473\n\nCP概念",
-    "slug": "cp概念473"
+    "slug": "cp概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0474",
@@ -9951,7 +10447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念474\n\nCP概念",
-    "slug": "cp概念474"
+    "slug": "cp概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0475",
@@ -9972,7 +10469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念475\n\nCP概念",
-    "slug": "cp概念475"
+    "slug": "cp概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0476",
@@ -9993,7 +10491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念476\n\nCP概念",
-    "slug": "cp概念476"
+    "slug": "cp概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0477",
@@ -10014,7 +10513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念477\n\nCP概念",
-    "slug": "cp概念477"
+    "slug": "cp概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0478",
@@ -10035,7 +10535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念478\n\nCP概念",
-    "slug": "cp概念478"
+    "slug": "cp概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0479",
@@ -10056,7 +10557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念479\n\nCP概念",
-    "slug": "cp概念479"
+    "slug": "cp概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0480",
@@ -10077,7 +10579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念480\n\nCP概念",
-    "slug": "cp概念480"
+    "slug": "cp概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0481",
@@ -10098,7 +10601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念481\n\nCP概念",
-    "slug": "cp概念481"
+    "slug": "cp概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0482",
@@ -10119,7 +10623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念482\n\nCP概念",
-    "slug": "cp概念482"
+    "slug": "cp概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0483",
@@ -10140,7 +10645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念483\n\nCP概念",
-    "slug": "cp概念483"
+    "slug": "cp概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0484",
@@ -10161,7 +10667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念484\n\nCP概念",
-    "slug": "cp概念484"
+    "slug": "cp概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0485",
@@ -10182,7 +10689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念485\n\nCP概念",
-    "slug": "cp概念485"
+    "slug": "cp概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0486",
@@ -10203,7 +10711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念486\n\nCP概念",
-    "slug": "cp概念486"
+    "slug": "cp概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0487",
@@ -10224,7 +10733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念487\n\nCP概念",
-    "slug": "cp概念487"
+    "slug": "cp概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0488",
@@ -10245,7 +10755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念488\n\nCP概念",
-    "slug": "cp概念488"
+    "slug": "cp概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0489",
@@ -10266,7 +10777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念489\n\nCP概念",
-    "slug": "cp概念489"
+    "slug": "cp概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0490",
@@ -10287,7 +10799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念490\n\nCP概念",
-    "slug": "cp概念490"
+    "slug": "cp概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0491",
@@ -10308,7 +10821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念491\n\nCP概念",
-    "slug": "cp概念491"
+    "slug": "cp概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0492",
@@ -10329,7 +10843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念492\n\nCP概念",
-    "slug": "cp概念492"
+    "slug": "cp概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0493",
@@ -10350,7 +10865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念493\n\nCP概念",
-    "slug": "cp概念493"
+    "slug": "cp概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0494",
@@ -10371,7 +10887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念494\n\nCP概念",
-    "slug": "cp概念494"
+    "slug": "cp概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0495",
@@ -10392,7 +10909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念495\n\nCP概念",
-    "slug": "cp概念495"
+    "slug": "cp概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0496",
@@ -10413,7 +10931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念496\n\nCP概念",
-    "slug": "cp概念496"
+    "slug": "cp概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0497",
@@ -10434,7 +10953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念497\n\nCP概念",
-    "slug": "cp概念497"
+    "slug": "cp概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0498",
@@ -10455,7 +10975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念498\n\nCP概念",
-    "slug": "cp概念498"
+    "slug": "cp概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0499",
@@ -10476,7 +10997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念499\n\nCP概念",
-    "slug": "cp概念499"
+    "slug": "cp概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0500",
@@ -10497,7 +11019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念500\n\nCP概念",
-    "slug": "cp概念500"
+    "slug": "cp概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0501",
@@ -10518,7 +11041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念501\n\nCP概念",
-    "slug": "cp概念501"
+    "slug": "cp概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0502",
@@ -10539,7 +11063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念502\n\nCP概念",
-    "slug": "cp概念502"
+    "slug": "cp概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0503",
@@ -10560,7 +11085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念503\n\nCP概念",
-    "slug": "cp概念503"
+    "slug": "cp概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0504",
@@ -10581,7 +11107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念504\n\nCP概念",
-    "slug": "cp概念504"
+    "slug": "cp概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0505",
@@ -10602,7 +11129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念505\n\nCP概念",
-    "slug": "cp概念505"
+    "slug": "cp概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0506",
@@ -10623,7 +11151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念506\n\nCP概念",
-    "slug": "cp概念506"
+    "slug": "cp概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0507",
@@ -10644,7 +11173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念507\n\nCP概念",
-    "slug": "cp概念507"
+    "slug": "cp概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0508",
@@ -10665,7 +11195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念508\n\nCP概念",
-    "slug": "cp概念508"
+    "slug": "cp概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0509",
@@ -10686,7 +11217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念509\n\nCP概念",
-    "slug": "cp概念509"
+    "slug": "cp概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0510",
@@ -10707,7 +11239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念510\n\nCP概念",
-    "slug": "cp概念510"
+    "slug": "cp概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0511",
@@ -10728,7 +11261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念511\n\nCP概念",
-    "slug": "cp概念511"
+    "slug": "cp概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0512",
@@ -10749,7 +11283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念512\n\nCP概念",
-    "slug": "cp概念512"
+    "slug": "cp概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0513",
@@ -10770,7 +11305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念513\n\nCP概念",
-    "slug": "cp概念513"
+    "slug": "cp概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0514",
@@ -10791,7 +11327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念514\n\nCP概念",
-    "slug": "cp概念514"
+    "slug": "cp概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0515",
@@ -10812,7 +11349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念515\n\nCP概念",
-    "slug": "cp概念515"
+    "slug": "cp概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0516",
@@ -10833,7 +11371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念516\n\nCP概念",
-    "slug": "cp概念516"
+    "slug": "cp概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0517",
@@ -10854,7 +11393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念517\n\nCP概念",
-    "slug": "cp概念517"
+    "slug": "cp概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0518",
@@ -10875,7 +11415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念518\n\nCP概念",
-    "slug": "cp概念518"
+    "slug": "cp概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0519",
@@ -10896,7 +11437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念519\n\nCP概念",
-    "slug": "cp概念519"
+    "slug": "cp概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0520",
@@ -10917,7 +11459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念520\n\nCP概念",
-    "slug": "cp概念520"
+    "slug": "cp概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0521",
@@ -10938,7 +11481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念521\n\nCP概念",
-    "slug": "cp概念521"
+    "slug": "cp概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0522",
@@ -10959,7 +11503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念522\n\nCP概念",
-    "slug": "cp概念522"
+    "slug": "cp概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0523",
@@ -10980,7 +11525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念523\n\nCP概念",
-    "slug": "cp概念523"
+    "slug": "cp概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0524",
@@ -11001,7 +11547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念524\n\nCP概念",
-    "slug": "cp概念524"
+    "slug": "cp概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0525",
@@ -11022,7 +11569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念525\n\nCP概念",
-    "slug": "cp概念525"
+    "slug": "cp概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0526",
@@ -11043,7 +11591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念526\n\nCP概念",
-    "slug": "cp概念526"
+    "slug": "cp概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0527",
@@ -11064,7 +11613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念527\n\nCP概念",
-    "slug": "cp概念527"
+    "slug": "cp概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0528",
@@ -11085,7 +11635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念528\n\nCP概念",
-    "slug": "cp概念528"
+    "slug": "cp概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0529",
@@ -11106,7 +11657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念529\n\nCP概念",
-    "slug": "cp概念529"
+    "slug": "cp概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0530",
@@ -11127,7 +11679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念530\n\nCP概念",
-    "slug": "cp概念530"
+    "slug": "cp概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0531",
@@ -11148,7 +11701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念531\n\nCP概念",
-    "slug": "cp概念531"
+    "slug": "cp概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0532",
@@ -11169,7 +11723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念532\n\nCP概念",
-    "slug": "cp概念532"
+    "slug": "cp概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0533",
@@ -11190,7 +11745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念533\n\nCP概念",
-    "slug": "cp概念533"
+    "slug": "cp概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0534",
@@ -11211,7 +11767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念534\n\nCP概念",
-    "slug": "cp概念534"
+    "slug": "cp概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0535",
@@ -11232,7 +11789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念535\n\nCP概念",
-    "slug": "cp概念535"
+    "slug": "cp概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0536",
@@ -11253,7 +11811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念536\n\nCP概念",
-    "slug": "cp概念536"
+    "slug": "cp概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0537",
@@ -11274,7 +11833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念537\n\nCP概念",
-    "slug": "cp概念537"
+    "slug": "cp概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0538",
@@ -11295,7 +11855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念538\n\nCP概念",
-    "slug": "cp概念538"
+    "slug": "cp概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0539",
@@ -11316,7 +11877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念539\n\nCP概念",
-    "slug": "cp概念539"
+    "slug": "cp概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0540",
@@ -11337,7 +11899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念540\n\nCP概念",
-    "slug": "cp概念540"
+    "slug": "cp概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0541",
@@ -11358,7 +11921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念541\n\nCP概念",
-    "slug": "cp概念541"
+    "slug": "cp概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0542",
@@ -11379,7 +11943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念542\n\nCP概念",
-    "slug": "cp概念542"
+    "slug": "cp概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0543",
@@ -11400,7 +11965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念543\n\nCP概念",
-    "slug": "cp概念543"
+    "slug": "cp概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0544",
@@ -11421,7 +11987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念544\n\nCP概念",
-    "slug": "cp概念544"
+    "slug": "cp概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0545",
@@ -11442,7 +12009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念545\n\nCP概念",
-    "slug": "cp概念545"
+    "slug": "cp概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0546",
@@ -11463,7 +12031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念546\n\nCP概念",
-    "slug": "cp概念546"
+    "slug": "cp概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0547",
@@ -11484,7 +12053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念547\n\nCP概念",
-    "slug": "cp概念547"
+    "slug": "cp概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0548",
@@ -11505,7 +12075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念548\n\nCP概念",
-    "slug": "cp概念548"
+    "slug": "cp概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0549",
@@ -11526,7 +12097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念549\n\nCP概念",
-    "slug": "cp概念549"
+    "slug": "cp概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0550",
@@ -11547,7 +12119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念550\n\nCP概念",
-    "slug": "cp概念550"
+    "slug": "cp概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0551",
@@ -11568,7 +12141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念551\n\nCP概念",
-    "slug": "cp概念551"
+    "slug": "cp概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0552",
@@ -11589,7 +12163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念552\n\nCP概念",
-    "slug": "cp概念552"
+    "slug": "cp概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0553",
@@ -11610,7 +12185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念553\n\nCP概念",
-    "slug": "cp概念553"
+    "slug": "cp概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0554",
@@ -11631,7 +12207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念554\n\nCP概念",
-    "slug": "cp概念554"
+    "slug": "cp概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0555",
@@ -11652,7 +12229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念555\n\nCP概念",
-    "slug": "cp概念555"
+    "slug": "cp概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0556",
@@ -11673,7 +12251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念556\n\nCP概念",
-    "slug": "cp概念556"
+    "slug": "cp概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0557",
@@ -11694,7 +12273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念557\n\nCP概念",
-    "slug": "cp概念557"
+    "slug": "cp概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0558",
@@ -11715,7 +12295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念558\n\nCP概念",
-    "slug": "cp概念558"
+    "slug": "cp概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0559",
@@ -11736,7 +12317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念559\n\nCP概念",
-    "slug": "cp概念559"
+    "slug": "cp概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0560",
@@ -11757,7 +12339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念560\n\nCP概念",
-    "slug": "cp概念560"
+    "slug": "cp概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0561",
@@ -11778,7 +12361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念561\n\nCP概念",
-    "slug": "cp概念561"
+    "slug": "cp概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0562",
@@ -11799,7 +12383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念562\n\nCP概念",
-    "slug": "cp概念562"
+    "slug": "cp概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0563",
@@ -11820,7 +12405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念563\n\nCP概念",
-    "slug": "cp概念563"
+    "slug": "cp概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0564",
@@ -11841,7 +12427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念564\n\nCP概念",
-    "slug": "cp概念564"
+    "slug": "cp概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0565",
@@ -11862,7 +12449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念565\n\nCP概念",
-    "slug": "cp概念565"
+    "slug": "cp概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0566",
@@ -11883,7 +12471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念566\n\nCP概念",
-    "slug": "cp概念566"
+    "slug": "cp概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0567",
@@ -11904,7 +12493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念567\n\nCP概念",
-    "slug": "cp概念567"
+    "slug": "cp概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0568",
@@ -11925,7 +12515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念568\n\nCP概念",
-    "slug": "cp概念568"
+    "slug": "cp概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0569",
@@ -11946,7 +12537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念569\n\nCP概念",
-    "slug": "cp概念569"
+    "slug": "cp概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0570",
@@ -11967,7 +12559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念570\n\nCP概念",
-    "slug": "cp概念570"
+    "slug": "cp概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0571",
@@ -11988,7 +12581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念571\n\nCP概念",
-    "slug": "cp概念571"
+    "slug": "cp概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0572",
@@ -12009,7 +12603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念572\n\nCP概念",
-    "slug": "cp概念572"
+    "slug": "cp概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0573",
@@ -12030,7 +12625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念573\n\nCP概念",
-    "slug": "cp概念573"
+    "slug": "cp概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0574",
@@ -12051,7 +12647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念574\n\nCP概念",
-    "slug": "cp概念574"
+    "slug": "cp概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0575",
@@ -12072,7 +12669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念575\n\nCP概念",
-    "slug": "cp概念575"
+    "slug": "cp概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0576",
@@ -12093,7 +12691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念576\n\nCP概念",
-    "slug": "cp概念576"
+    "slug": "cp概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0577",
@@ -12114,7 +12713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念577\n\nCP概念",
-    "slug": "cp概念577"
+    "slug": "cp概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0578",
@@ -12135,7 +12735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念578\n\nCP概念",
-    "slug": "cp概念578"
+    "slug": "cp概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0579",
@@ -12156,7 +12757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念579\n\nCP概念",
-    "slug": "cp概念579"
+    "slug": "cp概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0580",
@@ -12177,7 +12779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念580\n\nCP概念",
-    "slug": "cp概念580"
+    "slug": "cp概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0581",
@@ -12198,7 +12801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念581\n\nCP概念",
-    "slug": "cp概念581"
+    "slug": "cp概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0582",
@@ -12219,7 +12823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念582\n\nCP概念",
-    "slug": "cp概念582"
+    "slug": "cp概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0583",
@@ -12240,7 +12845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念583\n\nCP概念",
-    "slug": "cp概念583"
+    "slug": "cp概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0584",
@@ -12261,7 +12867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念584\n\nCP概念",
-    "slug": "cp概念584"
+    "slug": "cp概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0585",
@@ -12282,7 +12889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念585\n\nCP概念",
-    "slug": "cp概念585"
+    "slug": "cp概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0586",
@@ -12303,7 +12911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念586\n\nCP概念",
-    "slug": "cp概念586"
+    "slug": "cp概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0587",
@@ -12324,7 +12933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念587\n\nCP概念",
-    "slug": "cp概念587"
+    "slug": "cp概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0588",
@@ -12345,7 +12955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念588\n\nCP概念",
-    "slug": "cp概念588"
+    "slug": "cp概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0589",
@@ -12366,7 +12977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念589\n\nCP概念",
-    "slug": "cp概念589"
+    "slug": "cp概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0590",
@@ -12387,7 +12999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念590\n\nCP概念",
-    "slug": "cp概念590"
+    "slug": "cp概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0591",
@@ -12408,7 +13021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念591\n\nCP概念",
-    "slug": "cp概念591"
+    "slug": "cp概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0592",
@@ -12429,7 +13043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念592\n\nCP概念",
-    "slug": "cp概念592"
+    "slug": "cp概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0593",
@@ -12450,7 +13065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念593\n\nCP概念",
-    "slug": "cp概念593"
+    "slug": "cp概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0594",
@@ -12471,7 +13087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念594\n\nCP概念",
-    "slug": "cp概念594"
+    "slug": "cp概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0595",
@@ -12492,7 +13109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念595\n\nCP概念",
-    "slug": "cp概念595"
+    "slug": "cp概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0596",
@@ -12513,7 +13131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念596\n\nCP概念",
-    "slug": "cp概念596"
+    "slug": "cp概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0597",
@@ -12534,7 +13153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念597\n\nCP概念",
-    "slug": "cp概念597"
+    "slug": "cp概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0598",
@@ -12555,7 +13175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念598\n\nCP概念",
-    "slug": "cp概念598"
+    "slug": "cp概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0599",
@@ -12576,7 +13197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念599\n\nCP概念",
-    "slug": "cp概念599"
+    "slug": "cp概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0600",
@@ -12597,7 +13219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念600\n\nCP概念",
-    "slug": "cp概念600"
+    "slug": "cp概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0601",
@@ -12618,7 +13241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念601\n\nCP概念",
-    "slug": "cp概念601"
+    "slug": "cp概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0602",
@@ -12639,7 +13263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念602\n\nCP概念",
-    "slug": "cp概念602"
+    "slug": "cp概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0603",
@@ -12660,7 +13285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念603\n\nCP概念",
-    "slug": "cp概念603"
+    "slug": "cp概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0604",
@@ -12681,7 +13307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念604\n\nCP概念",
-    "slug": "cp概念604"
+    "slug": "cp概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0605",
@@ -12702,7 +13329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念605\n\nCP概念",
-    "slug": "cp概念605"
+    "slug": "cp概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0606",
@@ -12723,7 +13351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念606\n\nCP概念",
-    "slug": "cp概念606"
+    "slug": "cp概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0607",
@@ -12744,7 +13373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念607\n\nCP概念",
-    "slug": "cp概念607"
+    "slug": "cp概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0608",
@@ -12765,7 +13395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念608\n\nCP概念",
-    "slug": "cp概念608"
+    "slug": "cp概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0609",
@@ -12786,7 +13417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念609\n\nCP概念",
-    "slug": "cp概念609"
+    "slug": "cp概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0610",
@@ -12807,7 +13439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念610\n\nCP概念",
-    "slug": "cp概念610"
+    "slug": "cp概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0611",
@@ -12828,7 +13461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念611\n\nCP概念",
-    "slug": "cp概念611"
+    "slug": "cp概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0612",
@@ -12849,7 +13483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念612\n\nCP概念",
-    "slug": "cp概念612"
+    "slug": "cp概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0613",
@@ -12870,7 +13505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念613\n\nCP概念",
-    "slug": "cp概念613"
+    "slug": "cp概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0614",
@@ -12891,7 +13527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念614\n\nCP概念",
-    "slug": "cp概念614"
+    "slug": "cp概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0615",
@@ -12912,7 +13549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念615\n\nCP概念",
-    "slug": "cp概念615"
+    "slug": "cp概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0616",
@@ -12933,7 +13571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念616\n\nCP概念",
-    "slug": "cp概念616"
+    "slug": "cp概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0617",
@@ -12954,7 +13593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念617\n\nCP概念",
-    "slug": "cp概念617"
+    "slug": "cp概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0618",
@@ -12975,7 +13615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念618\n\nCP概念",
-    "slug": "cp概念618"
+    "slug": "cp概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0619",
@@ -12996,7 +13637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念619\n\nCP概念",
-    "slug": "cp概念619"
+    "slug": "cp概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0620",
@@ -13017,7 +13659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念620\n\nCP概念",
-    "slug": "cp概念620"
+    "slug": "cp概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0621",
@@ -13038,7 +13681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念621\n\nCP概念",
-    "slug": "cp概念621"
+    "slug": "cp概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0622",
@@ -13059,7 +13703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念622\n\nCP概念",
-    "slug": "cp概念622"
+    "slug": "cp概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0623",
@@ -13080,7 +13725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念623\n\nCP概念",
-    "slug": "cp概念623"
+    "slug": "cp概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0624",
@@ -13101,7 +13747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念624\n\nCP概念",
-    "slug": "cp概念624"
+    "slug": "cp概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0625",
@@ -13122,7 +13769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念625\n\nCP概念",
-    "slug": "cp概念625"
+    "slug": "cp概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0626",
@@ -13143,7 +13791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念626\n\nCP概念",
-    "slug": "cp概念626"
+    "slug": "cp概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0627",
@@ -13164,7 +13813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念627\n\nCP概念",
-    "slug": "cp概念627"
+    "slug": "cp概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0628",
@@ -13185,7 +13835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念628\n\nCP概念",
-    "slug": "cp概念628"
+    "slug": "cp概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0629",
@@ -13206,7 +13857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念629\n\nCP概念",
-    "slug": "cp概念629"
+    "slug": "cp概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0630",
@@ -13227,7 +13879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念630\n\nCP概念",
-    "slug": "cp概念630"
+    "slug": "cp概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0631",
@@ -13248,7 +13901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念631\n\nCP概念",
-    "slug": "cp概念631"
+    "slug": "cp概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0632",
@@ -13269,7 +13923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念632\n\nCP概念",
-    "slug": "cp概念632"
+    "slug": "cp概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0633",
@@ -13290,7 +13945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念633\n\nCP概念",
-    "slug": "cp概念633"
+    "slug": "cp概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0634",
@@ -13311,7 +13967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念634\n\nCP概念",
-    "slug": "cp概念634"
+    "slug": "cp概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0635",
@@ -13332,7 +13989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念635\n\nCP概念",
-    "slug": "cp概念635"
+    "slug": "cp概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0636",
@@ -13353,7 +14011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念636\n\nCP概念",
-    "slug": "cp概念636"
+    "slug": "cp概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0637",
@@ -13374,7 +14033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念637\n\nCP概念",
-    "slug": "cp概念637"
+    "slug": "cp概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0638",
@@ -13395,7 +14055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念638\n\nCP概念",
-    "slug": "cp概念638"
+    "slug": "cp概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0639",
@@ -13416,7 +14077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念639\n\nCP概念",
-    "slug": "cp概念639"
+    "slug": "cp概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0640",
@@ -13437,7 +14099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念640\n\nCP概念",
-    "slug": "cp概念640"
+    "slug": "cp概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0641",
@@ -13458,7 +14121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念641\n\nCP概念",
-    "slug": "cp概念641"
+    "slug": "cp概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0642",
@@ -13479,7 +14143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念642\n\nCP概念",
-    "slug": "cp概念642"
+    "slug": "cp概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0643",
@@ -13500,7 +14165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念643\n\nCP概念",
-    "slug": "cp概念643"
+    "slug": "cp概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0644",
@@ -13521,7 +14187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念644\n\nCP概念",
-    "slug": "cp概念644"
+    "slug": "cp概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0645",
@@ -13542,7 +14209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念645\n\nCP概念",
-    "slug": "cp概念645"
+    "slug": "cp概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0646",
@@ -13563,7 +14231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念646\n\nCP概念",
-    "slug": "cp概念646"
+    "slug": "cp概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0647",
@@ -13584,7 +14253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念647\n\nCP概念",
-    "slug": "cp概念647"
+    "slug": "cp概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0648",
@@ -13605,7 +14275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念648\n\nCP概念",
-    "slug": "cp概念648"
+    "slug": "cp概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0649",
@@ -13626,7 +14297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念649\n\nCP概念",
-    "slug": "cp概念649"
+    "slug": "cp概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0650",
@@ -13647,7 +14319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念650\n\nCP概念",
-    "slug": "cp概念650"
+    "slug": "cp概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0651",
@@ -13668,7 +14341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念651\n\nCP概念",
-    "slug": "cp概念651"
+    "slug": "cp概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0652",
@@ -13689,7 +14363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念652\n\nCP概念",
-    "slug": "cp概念652"
+    "slug": "cp概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0653",
@@ -13710,7 +14385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念653\n\nCP概念",
-    "slug": "cp概念653"
+    "slug": "cp概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0654",
@@ -13731,7 +14407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念654\n\nCP概念",
-    "slug": "cp概念654"
+    "slug": "cp概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0655",
@@ -13752,7 +14429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念655\n\nCP概念",
-    "slug": "cp概念655"
+    "slug": "cp概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0656",
@@ -13773,7 +14451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念656\n\nCP概念",
-    "slug": "cp概念656"
+    "slug": "cp概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0657",
@@ -13794,7 +14473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念657\n\nCP概念",
-    "slug": "cp概念657"
+    "slug": "cp概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0658",
@@ -13815,7 +14495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念658\n\nCP概念",
-    "slug": "cp概念658"
+    "slug": "cp概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0659",
@@ -13836,7 +14517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念659\n\nCP概念",
-    "slug": "cp概念659"
+    "slug": "cp概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0660",
@@ -13857,7 +14539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念660\n\nCP概念",
-    "slug": "cp概念660"
+    "slug": "cp概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0661",
@@ -13878,7 +14561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念661\n\nCP概念",
-    "slug": "cp概念661"
+    "slug": "cp概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0662",
@@ -13899,7 +14583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念662\n\nCP概念",
-    "slug": "cp概念662"
+    "slug": "cp概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0663",
@@ -13920,7 +14605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念663\n\nCP概念",
-    "slug": "cp概念663"
+    "slug": "cp概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0664",
@@ -13941,7 +14627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念664\n\nCP概念",
-    "slug": "cp概念664"
+    "slug": "cp概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0665",
@@ -13962,7 +14649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念665\n\nCP概念",
-    "slug": "cp概念665"
+    "slug": "cp概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0666",
@@ -13983,7 +14671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念666\n\nCP概念",
-    "slug": "cp概念666"
+    "slug": "cp概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0667",
@@ -14004,7 +14693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念667\n\nCP概念",
-    "slug": "cp概念667"
+    "slug": "cp概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0668",
@@ -14025,7 +14715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念668\n\nCP概念",
-    "slug": "cp概念668"
+    "slug": "cp概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0669",
@@ -14046,7 +14737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念669\n\nCP概念",
-    "slug": "cp概念669"
+    "slug": "cp概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0670",
@@ -14067,7 +14759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念670\n\nCP概念",
-    "slug": "cp概念670"
+    "slug": "cp概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0671",
@@ -14088,7 +14781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念671\n\nCP概念",
-    "slug": "cp概念671"
+    "slug": "cp概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0672",
@@ -14109,7 +14803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念672\n\nCP概念",
-    "slug": "cp概念672"
+    "slug": "cp概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0673",
@@ -14130,7 +14825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念673\n\nCP概念",
-    "slug": "cp概念673"
+    "slug": "cp概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0674",
@@ -14151,7 +14847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念674\n\nCP概念",
-    "slug": "cp概念674"
+    "slug": "cp概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0675",
@@ -14172,7 +14869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念675\n\nCP概念",
-    "slug": "cp概念675"
+    "slug": "cp概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0676",
@@ -14193,7 +14891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念676\n\nCP概念",
-    "slug": "cp概念676"
+    "slug": "cp概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0677",
@@ -14214,7 +14913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念677\n\nCP概念",
-    "slug": "cp概念677"
+    "slug": "cp概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0678",
@@ -14235,7 +14935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念678\n\nCP概念",
-    "slug": "cp概念678"
+    "slug": "cp概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0679",
@@ -14256,7 +14957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念679\n\nCP概念",
-    "slug": "cp概念679"
+    "slug": "cp概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0680",
@@ -14277,7 +14979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念680\n\nCP概念",
-    "slug": "cp概念680"
+    "slug": "cp概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0681",
@@ -14298,7 +15001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念681\n\nCP概念",
-    "slug": "cp概念681"
+    "slug": "cp概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0682",
@@ -14319,7 +15023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念682\n\nCP概念",
-    "slug": "cp概念682"
+    "slug": "cp概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0683",
@@ -14340,7 +15045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念683\n\nCP概念",
-    "slug": "cp概念683"
+    "slug": "cp概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0684",
@@ -14361,7 +15067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念684\n\nCP概念",
-    "slug": "cp概念684"
+    "slug": "cp概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0685",
@@ -14382,7 +15089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念685\n\nCP概念",
-    "slug": "cp概念685"
+    "slug": "cp概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0686",
@@ -14403,7 +15111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念686\n\nCP概念",
-    "slug": "cp概念686"
+    "slug": "cp概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0687",
@@ -14424,7 +15133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念687\n\nCP概念",
-    "slug": "cp概念687"
+    "slug": "cp概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0688",
@@ -14445,7 +15155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念688\n\nCP概念",
-    "slug": "cp概念688"
+    "slug": "cp概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0689",
@@ -14466,7 +15177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念689\n\nCP概念",
-    "slug": "cp概念689"
+    "slug": "cp概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0690",
@@ -14487,7 +15199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念690\n\nCP概念",
-    "slug": "cp概念690"
+    "slug": "cp概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0691",
@@ -14508,7 +15221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念691\n\nCP概念",
-    "slug": "cp概念691"
+    "slug": "cp概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0692",
@@ -14529,7 +15243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念692\n\nCP概念",
-    "slug": "cp概念692"
+    "slug": "cp概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0693",
@@ -14550,7 +15265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念693\n\nCP概念",
-    "slug": "cp概念693"
+    "slug": "cp概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0694",
@@ -14571,7 +15287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念694\n\nCP概念",
-    "slug": "cp概念694"
+    "slug": "cp概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0695",
@@ -14592,7 +15309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念695\n\nCP概念",
-    "slug": "cp概念695"
+    "slug": "cp概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0696",
@@ -14613,7 +15331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念696\n\nCP概念",
-    "slug": "cp概念696"
+    "slug": "cp概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0697",
@@ -14634,7 +15353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念697\n\nCP概念",
-    "slug": "cp概念697"
+    "slug": "cp概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0698",
@@ -14655,7 +15375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念698\n\nCP概念",
-    "slug": "cp概念698"
+    "slug": "cp概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0699",
@@ -14676,7 +15397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念699\n\nCP概念",
-    "slug": "cp概念699"
+    "slug": "cp概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0700",
@@ -14697,7 +15419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念700\n\nCP概念",
-    "slug": "cp概念700"
+    "slug": "cp概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0701",
@@ -14718,7 +15441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念701\n\nCP概念",
-    "slug": "cp概念701"
+    "slug": "cp概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0702",
@@ -14739,7 +15463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念702\n\nCP概念",
-    "slug": "cp概念702"
+    "slug": "cp概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0703",
@@ -14760,7 +15485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念703\n\nCP概念",
-    "slug": "cp概念703"
+    "slug": "cp概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0704",
@@ -14781,7 +15507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念704\n\nCP概念",
-    "slug": "cp概念704"
+    "slug": "cp概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0705",
@@ -14802,7 +15529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念705\n\nCP概念",
-    "slug": "cp概念705"
+    "slug": "cp概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0706",
@@ -14823,7 +15551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念706\n\nCP概念",
-    "slug": "cp概念706"
+    "slug": "cp概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0707",
@@ -14844,7 +15573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念707\n\nCP概念",
-    "slug": "cp概念707"
+    "slug": "cp概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0708",
@@ -14865,7 +15595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念708\n\nCP概念",
-    "slug": "cp概念708"
+    "slug": "cp概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0709",
@@ -14886,7 +15617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念709\n\nCP概念",
-    "slug": "cp概念709"
+    "slug": "cp概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0710",
@@ -14907,7 +15639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念710\n\nCP概念",
-    "slug": "cp概念710"
+    "slug": "cp概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0711",
@@ -14928,7 +15661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念711\n\nCP概念",
-    "slug": "cp概念711"
+    "slug": "cp概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0712",
@@ -14949,7 +15683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念712\n\nCP概念",
-    "slug": "cp概念712"
+    "slug": "cp概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0713",
@@ -14970,7 +15705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念713\n\nCP概念",
-    "slug": "cp概念713"
+    "slug": "cp概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0714",
@@ -14991,7 +15727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念714\n\nCP概念",
-    "slug": "cp概念714"
+    "slug": "cp概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0715",
@@ -15012,7 +15749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念715\n\nCP概念",
-    "slug": "cp概念715"
+    "slug": "cp概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0716",
@@ -15033,7 +15771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念716\n\nCP概念",
-    "slug": "cp概念716"
+    "slug": "cp概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0717",
@@ -15054,7 +15793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念717\n\nCP概念",
-    "slug": "cp概念717"
+    "slug": "cp概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0718",
@@ -15075,7 +15815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念718\n\nCP概念",
-    "slug": "cp概念718"
+    "slug": "cp概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0719",
@@ -15096,7 +15837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念719\n\nCP概念",
-    "slug": "cp概念719"
+    "slug": "cp概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0720",
@@ -15117,7 +15859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念720\n\nCP概念",
-    "slug": "cp概念720"
+    "slug": "cp概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0721",
@@ -15138,7 +15881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念721\n\nCP概念",
-    "slug": "cp概念721"
+    "slug": "cp概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0722",
@@ -15159,7 +15903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念722\n\nCP概念",
-    "slug": "cp概念722"
+    "slug": "cp概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0723",
@@ -15180,7 +15925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念723\n\nCP概念",
-    "slug": "cp概念723"
+    "slug": "cp概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0724",
@@ -15201,7 +15947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念724\n\nCP概念",
-    "slug": "cp概念724"
+    "slug": "cp概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0725",
@@ -15222,7 +15969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念725\n\nCP概念",
-    "slug": "cp概念725"
+    "slug": "cp概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0726",
@@ -15243,7 +15991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念726\n\nCP概念",
-    "slug": "cp概念726"
+    "slug": "cp概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0727",
@@ -15264,7 +16013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念727\n\nCP概念",
-    "slug": "cp概念727"
+    "slug": "cp概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0728",
@@ -15285,7 +16035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念728\n\nCP概念",
-    "slug": "cp概念728"
+    "slug": "cp概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0729",
@@ -15306,7 +16057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念729\n\nCP概念",
-    "slug": "cp概念729"
+    "slug": "cp概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0730",
@@ -15327,7 +16079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念730\n\nCP概念",
-    "slug": "cp概念730"
+    "slug": "cp概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0731",
@@ -15348,7 +16101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念731\n\nCP概念",
-    "slug": "cp概念731"
+    "slug": "cp概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0732",
@@ -15369,7 +16123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念732\n\nCP概念",
-    "slug": "cp概念732"
+    "slug": "cp概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0733",
@@ -15390,7 +16145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念733\n\nCP概念",
-    "slug": "cp概念733"
+    "slug": "cp概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0734",
@@ -15411,7 +16167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念734\n\nCP概念",
-    "slug": "cp概念734"
+    "slug": "cp概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0735",
@@ -15432,7 +16189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP概念735\n\nCP概念",
-    "slug": "cp概念735"
+    "slug": "cp概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0736",
@@ -15453,7 +16211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深736\n\nCP深入",
-    "slug": "cp深736"
+    "slug": "cp深736",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0737",
@@ -15474,7 +16233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深737\n\nCP深入",
-    "slug": "cp深737"
+    "slug": "cp深737",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0738",
@@ -15495,7 +16255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深738\n\nCP深入",
-    "slug": "cp深738"
+    "slug": "cp深738",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0739",
@@ -15516,7 +16277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深739\n\nCP深入",
-    "slug": "cp深739"
+    "slug": "cp深739",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0740",
@@ -15537,7 +16299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深740\n\nCP深入",
-    "slug": "cp深740"
+    "slug": "cp深740",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0741",
@@ -15558,7 +16321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深741\n\nCP深入",
-    "slug": "cp深741"
+    "slug": "cp深741",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0742",
@@ -15579,7 +16343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深742\n\nCP深入",
-    "slug": "cp深742"
+    "slug": "cp深742",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0743",
@@ -15600,7 +16365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深743\n\nCP深入",
-    "slug": "cp深743"
+    "slug": "cp深743",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0744",
@@ -15621,7 +16387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深744\n\nCP深入",
-    "slug": "cp深744"
+    "slug": "cp深744",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0745",
@@ -15642,7 +16409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深745\n\nCP深入",
-    "slug": "cp深745"
+    "slug": "cp深745",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0746",
@@ -15663,7 +16431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深746\n\nCP深入",
-    "slug": "cp深746"
+    "slug": "cp深746",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0747",
@@ -15684,7 +16453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深747\n\nCP深入",
-    "slug": "cp深747"
+    "slug": "cp深747",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0748",
@@ -15705,7 +16475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深748\n\nCP深入",
-    "slug": "cp深748"
+    "slug": "cp深748",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0749",
@@ -15726,7 +16497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深749\n\nCP深入",
-    "slug": "cp深749"
+    "slug": "cp深749",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0750",
@@ -15747,7 +16519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深750\n\nCP深入",
-    "slug": "cp深750"
+    "slug": "cp深750",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0751",
@@ -15768,7 +16541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深751\n\nCP深入",
-    "slug": "cp深751"
+    "slug": "cp深751",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0752",
@@ -15789,7 +16563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深752\n\nCP深入",
-    "slug": "cp深752"
+    "slug": "cp深752",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0753",
@@ -15810,7 +16585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深753\n\nCP深入",
-    "slug": "cp深753"
+    "slug": "cp深753",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0754",
@@ -15831,7 +16607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深754\n\nCP深入",
-    "slug": "cp深754"
+    "slug": "cp深754",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0755",
@@ -15852,7 +16629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深755\n\nCP深入",
-    "slug": "cp深755"
+    "slug": "cp深755",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0756",
@@ -15873,7 +16651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深756\n\nCP深入",
-    "slug": "cp深756"
+    "slug": "cp深756",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0757",
@@ -15894,7 +16673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深757\n\nCP深入",
-    "slug": "cp深757"
+    "slug": "cp深757",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0758",
@@ -15915,7 +16695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深758\n\nCP深入",
-    "slug": "cp深758"
+    "slug": "cp深758",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0759",
@@ -15936,7 +16717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深759\n\nCP深入",
-    "slug": "cp深759"
+    "slug": "cp深759",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0760",
@@ -15957,7 +16739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深760\n\nCP深入",
-    "slug": "cp深760"
+    "slug": "cp深760",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0761",
@@ -15978,7 +16761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深761\n\nCP深入",
-    "slug": "cp深761"
+    "slug": "cp深761",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0762",
@@ -15999,7 +16783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深762\n\nCP深入",
-    "slug": "cp深762"
+    "slug": "cp深762",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0763",
@@ -16020,7 +16805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深763\n\nCP深入",
-    "slug": "cp深763"
+    "slug": "cp深763",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0764",
@@ -16041,7 +16827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深764\n\nCP深入",
-    "slug": "cp深764"
+    "slug": "cp深764",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0765",
@@ -16062,7 +16849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深765\n\nCP深入",
-    "slug": "cp深765"
+    "slug": "cp深765",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0766",
@@ -16083,7 +16871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深766\n\nCP深入",
-    "slug": "cp深766"
+    "slug": "cp深766",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0767",
@@ -16104,7 +16893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深767\n\nCP深入",
-    "slug": "cp深767"
+    "slug": "cp深767",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0768",
@@ -16125,7 +16915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深768\n\nCP深入",
-    "slug": "cp深768"
+    "slug": "cp深768",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0769",
@@ -16146,7 +16937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深769\n\nCP深入",
-    "slug": "cp深769"
+    "slug": "cp深769",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0770",
@@ -16167,7 +16959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深770\n\nCP深入",
-    "slug": "cp深770"
+    "slug": "cp深770",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0771",
@@ -16188,7 +16981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深771\n\nCP深入",
-    "slug": "cp深771"
+    "slug": "cp深771",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0772",
@@ -16209,7 +17003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深772\n\nCP深入",
-    "slug": "cp深772"
+    "slug": "cp深772",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0773",
@@ -16230,7 +17025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深773\n\nCP深入",
-    "slug": "cp深773"
+    "slug": "cp深773",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0774",
@@ -16251,7 +17047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深774\n\nCP深入",
-    "slug": "cp深774"
+    "slug": "cp深774",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0775",
@@ -16272,7 +17069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深775\n\nCP深入",
-    "slug": "cp深775"
+    "slug": "cp深775",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0776",
@@ -16293,7 +17091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深776\n\nCP深入",
-    "slug": "cp深776"
+    "slug": "cp深776",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0777",
@@ -16314,7 +17113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深777\n\nCP深入",
-    "slug": "cp深777"
+    "slug": "cp深777",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0778",
@@ -16335,7 +17135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深778\n\nCP深入",
-    "slug": "cp深778"
+    "slug": "cp深778",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0779",
@@ -16356,7 +17157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深779\n\nCP深入",
-    "slug": "cp深779"
+    "slug": "cp深779",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0780",
@@ -16377,7 +17179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深780\n\nCP深入",
-    "slug": "cp深780"
+    "slug": "cp深780",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0781",
@@ -16398,7 +17201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深781\n\nCP深入",
-    "slug": "cp深781"
+    "slug": "cp深781",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0782",
@@ -16419,7 +17223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深782\n\nCP深入",
-    "slug": "cp深782"
+    "slug": "cp深782",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0783",
@@ -16440,7 +17245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深783\n\nCP深入",
-    "slug": "cp深783"
+    "slug": "cp深783",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0784",
@@ -16461,7 +17267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深784\n\nCP深入",
-    "slug": "cp深784"
+    "slug": "cp深784",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0785",
@@ -16482,7 +17289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深785\n\nCP深入",
-    "slug": "cp深785"
+    "slug": "cp深785",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0786",
@@ -16503,7 +17311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深786\n\nCP深入",
-    "slug": "cp深786"
+    "slug": "cp深786",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0787",
@@ -16524,7 +17333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深787\n\nCP深入",
-    "slug": "cp深787"
+    "slug": "cp深787",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0788",
@@ -16545,7 +17355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深788\n\nCP深入",
-    "slug": "cp深788"
+    "slug": "cp深788",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0789",
@@ -16566,7 +17377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深789\n\nCP深入",
-    "slug": "cp深789"
+    "slug": "cp深789",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0790",
@@ -16587,7 +17399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深790\n\nCP深入",
-    "slug": "cp深790"
+    "slug": "cp深790",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0791",
@@ -16608,7 +17421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深791\n\nCP深入",
-    "slug": "cp深791"
+    "slug": "cp深791",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0792",
@@ -16629,7 +17443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深792\n\nCP深入",
-    "slug": "cp深792"
+    "slug": "cp深792",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0793",
@@ -16650,7 +17465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深793\n\nCP深入",
-    "slug": "cp深793"
+    "slug": "cp深793",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0794",
@@ -16671,7 +17487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深794\n\nCP深入",
-    "slug": "cp深794"
+    "slug": "cp深794",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0795",
@@ -16692,7 +17509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深795\n\nCP深入",
-    "slug": "cp深795"
+    "slug": "cp深795",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0796",
@@ -16713,7 +17531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深796\n\nCP深入",
-    "slug": "cp深796"
+    "slug": "cp深796",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0797",
@@ -16734,7 +17553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深797\n\nCP深入",
-    "slug": "cp深797"
+    "slug": "cp深797",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0798",
@@ -16755,7 +17575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深798\n\nCP深入",
-    "slug": "cp深798"
+    "slug": "cp深798",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0799",
@@ -16776,7 +17597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深799\n\nCP深入",
-    "slug": "cp深799"
+    "slug": "cp深799",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0800",
@@ -16797,7 +17619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深800\n\nCP深入",
-    "slug": "cp深800"
+    "slug": "cp深800",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0801",
@@ -16818,7 +17641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深801\n\nCP深入",
-    "slug": "cp深801"
+    "slug": "cp深801",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0802",
@@ -16839,7 +17663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深802\n\nCP深入",
-    "slug": "cp深802"
+    "slug": "cp深802",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0803",
@@ -16860,7 +17685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深803\n\nCP深入",
-    "slug": "cp深803"
+    "slug": "cp深803",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0804",
@@ -16881,7 +17707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深804\n\nCP深入",
-    "slug": "cp深804"
+    "slug": "cp深804",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0805",
@@ -16902,7 +17729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深805\n\nCP深入",
-    "slug": "cp深805"
+    "slug": "cp深805",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0806",
@@ -16923,7 +17751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深806\n\nCP深入",
-    "slug": "cp深806"
+    "slug": "cp深806",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0807",
@@ -16944,7 +17773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深807\n\nCP深入",
-    "slug": "cp深807"
+    "slug": "cp深807",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0808",
@@ -16965,7 +17795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深808\n\nCP深入",
-    "slug": "cp深808"
+    "slug": "cp深808",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0809",
@@ -16986,7 +17817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深809\n\nCP深入",
-    "slug": "cp深809"
+    "slug": "cp深809",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0810",
@@ -17007,7 +17839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深810\n\nCP深入",
-    "slug": "cp深810"
+    "slug": "cp深810",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0811",
@@ -17028,7 +17861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深811\n\nCP深入",
-    "slug": "cp深811"
+    "slug": "cp深811",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0812",
@@ -17049,7 +17883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深812\n\nCP深入",
-    "slug": "cp深812"
+    "slug": "cp深812",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0813",
@@ -17070,7 +17905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深813\n\nCP深入",
-    "slug": "cp深813"
+    "slug": "cp深813",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0814",
@@ -17091,7 +17927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深814\n\nCP深入",
-    "slug": "cp深814"
+    "slug": "cp深814",
+    "editorialStatus": "draft"
   },
   {
     "id": "cp-kp-0815",
@@ -17112,6 +17949,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CP深815\n\nCP深入",
-    "slug": "cp深815"
+    "slug": "cp深815",
+    "editorialStatus": "draft"
   }
 ]
